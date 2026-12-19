@@ -18,6 +18,7 @@ Dies ist ein inoffizielles Dozenten-Template, keine offizielle DHBW-Software.
 | Übungsblätter | Gemeinsame Quarto-Quelle für Studierenden-PDF und getrennte Musterlösung. |
 | Programmieraufgaben | Optionaler Startcode, Referenzlösung und Tests; geprüftes Startcode-ZIP als Download. |
 | Quizfragen | QuizAcademy-CSV mit Formatvalidator sowie Regeln für Verständnis, Transfer und angemessenen Anspruch. |
+| Kursplanung | `KURSPLAN.md` für die ausführliche Planung und kursspezifische Festlegungen; die Startseite zeigt die Kurzfassung. |
 | KI-Unterstützung | Toolübergreifende `AGENTS.md`-Regeln, Fachregeln, Kursglossar und sechs Aufgaben-Skills. |
 | Gemeinsamer Build | Versionsgebundene Werkzeuge für Cloud und GitHub Actions; Veröffentlichung erst nach erfolgreicher Prüfung. |
 
@@ -25,7 +26,7 @@ Die Quellen liegen unter `vorlesungen/`, `labs/`, `quizacademy/` und für Progra
 
 ## So funktioniert der Ablauf
 
-1. Kursrahmen, Lernziele und Begriffsfestlegungen in der unteren Homepage-Vorlage und in [GLOSSAR.md](GLOSSAR.md) pflegen.
+1. Kursrahmen, Lernziele und Begriffsfestlegungen in der unteren Homepage-Vorlage und in [GLOSSAR.md](GLOSSAR.md) pflegen; die ausführliche Planung und kursspezifische Festlegungen gehören in [KURSPLAN.md](KURSPLAN.md).
 2. Folien, Lernnotizen, Übungen und Quizfragen aus diesen Vorgaben entwickeln. Die [Projektregeln](AGENTS.md) und [Fachregeln](FACHREGELN.md) unterstützen konsistente, fachlich geprüfte Inhalte.
 3. Den gemeinsamen Build ausführen. Er erzeugt Website, Handouts, beide Übungsblattfassungen und vorhandene Startcode-Pakete zunächst in einem frischen Arbeitsverzeichnis. Nur ein vollständig erfolgreicher Lauf übernimmt die angeforderten Ergebnisse.
 4. Frische Ausgaben fachlich und visuell prüfen. Die veröffentlichbaren Materialien liegen in `_site/`; ein erfolgreicher Build allein belegt keine didaktische Qualität.
@@ -78,7 +79,7 @@ Nennen Sie im Auftrag den gewünschten Skill und das konkrete Ziel, zum Beispiel
 
 Die automatische Skill-Erkennung hängt vom KI-Tool ab. Falls nötig, geben Sie die Anleitung ausdrücklich vor: „Lesen Sie `.agents/skills/einheit-erstellen/SKILL.md` und bearbeiten Sie meinen Auftrag nach diesem Ablauf.“ Befehle aus den Anleitungen werden im Repository-Stamm ausgeführt.
 
-Dokumentieren Sie Modul, Semester, Vorkenntnisse, Lernziele, Zeitbudget und gegebenenfalls Sprache, Hardware und Zeitmodell im Abschnitt „Kursrahmen und Lernziele“ der untenstehenden Homepage-Vorlage. Bereits bekannte Angaben werden übernommen; die Skills fragen nur entscheidende Lücken nach. Größere didaktische Umstrukturierungen werden standardmäßig begründet vorgeschlagen. Ein Review ändert ohne Korrekturauftrag keine Materialien; ein erfolgreicher Build ersetzt keine fachliche Prüfung.
+Dokumentieren Sie Modul, Semester, Vorkenntnisse, Lernziele, Zeitbudget und gegebenenfalls Sprache, Hardware und Zeitmodell im Abschnitt „Kursrahmen und Lernziele“ der untenstehenden Homepage-Vorlage; die ausführliche Planung und kursspezifische Abweichungen von den allgemeinen Regeln halten Sie in [KURSPLAN.md](KURSPLAN.md) fest. Bereits bekannte Angaben werden übernommen; die Skills fragen nur entscheidende Lücken nach. Größere didaktische Umstrukturierungen werden standardmäßig begründet vorgeschlagen. Ein Review ändert ohne Korrekturauftrag keine Materialien; ein erfolgreicher Build ersetzt keine fachliche Prüfung.
 
 Weitere Hinweise einschließlich des CSV-Validators stehen unter [Projekt-Skills verwenden](TEMPLATE.md#projekt-skills-verwenden).
 

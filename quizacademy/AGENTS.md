@@ -22,6 +22,10 @@ QuizAcademy zeigt manchen Text nicht so an, wie er in der CSV-Datei steht:
 
 Der [Formatvalidator](../.agents/skills/quiz-erstellen/scripts/validate_quiz.py) meldet Leerzeichen, Tabulatoren und `||`; Listen von Dezimalzahlen sind beim Lesen zu prüfen.
 
+## Einsatz als Wiederholungsquiz
+
+Das Quiz einer Einheit wiederholt deren Inhalte und läuft zu Beginn der folgenden Einheit, bevor die Folien beginnen; siehe [Aufbau einer Vorlesungseinheit](../vorlesungen/AGENTS.md#aufbau-einer-vorlesungseinheit). Lege es als `quizacademy/einheit_NN.csv` mit der Nummer der wiederholten Einheit an. Ob das Quiz zur letzten Einheit im Selbststudium bearbeitet wird oder entfällt, legt der Kursplan fest. Richte die Fragenzahl nach der vorgesehenen Zeit für Quiz und Besprechung; die bisherigen Kurse verwenden vier bis sieben Fragen je Einheit. Erwähne das Quiz weder auf den Folien noch in den Lernnotizen.
+
 ## Schwierigkeit
 
 Wende die zentralen Regeln zu [Verständnis, Transfer und Prüfungsvorbereitung](../AGENTS.md#verständnis-transfer-und-prüfungsvorbereitung) an. Lege für jede Frage Lernziel und erforderliche eigenständige Denkleistung fest. Begriffsfragen bleiben für grundlegende Lernziele zulässig. Prüfe bei Anwendungs- und Transferzielen, ob die Frage mehr als das Wiederfinden einer Folienaussage verlangt: Auch eine Paraphrase oder ein bloßer Zahlen- bzw. Synonymwechsel kann dieselbe Routine abfragen.

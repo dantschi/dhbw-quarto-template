@@ -2,6 +2,26 @@
 
 Diese Regeln ergänzen die [zentralen Projektregeln](../AGENTS.md) und gelten für alle Quarto-Folien unter `vorlesungen/` (`vorlesungen/**/*.qmd`), einschließlich ihrer Notizen.
 
+## Aufbau einer Vorlesungseinheit
+
+Jede Vorlesungseinheit folgt standardmäßig demselben Ablauf. Abweichungen legt ein Kurs im Abschnitt „Kursspezifische Festlegungen“ von [KURSPLAN.md](../KURSPLAN.md) fest; Zeiten und Inhalte je Einheit stehen ebenfalls dort.
+
+| Phase | Ort | Inhalt |
+|-------|-----|--------|
+| Wiederholungsquiz | QuizAcademy, nicht auf den Folien | Kurze Fragen zur vorherigen Einheit, anschließend Besprechung häufiger Fehler; in der ersten Einheit stattdessen Kursorganisation |
+| Einstiegsfrage | erste inhaltliche Folie nach der Titelfolie | Aktivierende Frage zum Vorwissen, siehe unten |
+| Themenblöcke | Abschnittsfolie, Erarbeitung, Übungsfolie | Zwei bis drei Blöcke; jeder schließt mit einer Übungsaufgabe und deren Besprechung |
+| Abschluss | letzte Folien | Auflösung der Einstiegsfrage, Zusammenfassung, Aufgaben für das Selbststudium |
+
+- Das Wiederholungsquiz zu einer Einheit läuft zu Beginn der folgenden Einheit, bevor die Folien beginnen; es nutzt die Datei `quizacademy/einheit_NN.csv` der wiederholten Einheit (siehe [Quizregeln](../quizacademy/AGENTS.md#einsatz-als-wiederholungsquiz)). Erwähne das Quiz weder im Folientext noch in den Notizen, auch nicht in Agenda, Ablaufübersicht oder Hinweisen zum Selbststudium; die Notizen erscheinen im Handout. Zuordnung und Zeitbedarf stehen im Kursplan.
+- Jeder Themenblock beginnt mit einer [Abschnittsfolie](#sichtbare-abschnitte-und-orientierung), erarbeitet ein Lernziel der Einheit und schließt mit einer Übungsfolie „Übung A: [Thema]“, „Übung B: [Thema]“ usw. Die Übungsfolie nennt die zugehörige Aufgabe des Übungsblatts, die Bearbeitungs- und Besprechungszeit und die Aufgabenstellung. Ihre Notizen enthalten den Ablauf, eine vollständige Musterlösung und typische Fehler. Die Übung verlangt den eigenständigen Denkschritt des Lernziels und ist in der angegebenen Zeit mit den zugelassenen Hilfsmitteln lösbar. Kurze Verständnisfragen innerhalb eines Blocks sind zusätzlich möglich.
+- Der Abschluss beantwortet die Einstiegsfrage, soweit sie nicht schon im Verlauf aufgelöst wurde, und fasst die Kernaussagen zusammen. Eine Folie „Selbststudium bis Einheit [N+1]“ nennt die Aufgaben des Übungsblatts für zu Hause mit geschätztem Umfang.
+- Zu jeder Einheit gehört ein Übungsblatt. Seine ersten Aufgaben sind die Übungen der Vorlesung, danach folgen Aufgaben für das Selbststudium im festgelegten Umfang; Einzelheiten beschreibt der Skill [uebungsblatt-erstellen](../.agents/skills/uebungsblatt-erstellen/SKILL.md).
+
+Plane im Zeitbudget Quiz, Einstiegsfrage, Erarbeitung, Bearbeitung und Besprechung der Übungen sowie den Abschluss ein. Die bisherigen Kurse sehen bei 135 bis 180 min je Einheit etwa 10 bis 15 min für Quiz und Besprechung, 10 min für die Einstiegsfrage und 10 bis 15 min für den Abschluss vor; der Rest entfällt auf die Themenblöcke.
+
+Dieser Aufbau gilt beim Erstellen und inhaltlichen Überarbeiten einer Einheit. Reine Ausgabeprüfungen oder kleine technische Änderungen lösen keine automatische Umstrukturierung bestehender Vorlesungen aus.
+
 ## Aktivierende Einstiegsfrage je Vorlesung
 
 Beginne jede Vorlesungseinheit mit einer themenbezogenen Frage als erster inhaltlicher Folie nach der Titelfolie, vor Agenda und Lernzielen. Die Frage soll vorhandene Vorstellungen herausfordern und Vorwissen aktivieren: etwa eine begründete Vermutung, Vorhersage oder Entscheidung zu einem greifbaren Fall verlangen. Knüpfe an die dokumentierten Vorkenntnisse oder verständliche Alltagserfahrungen an. Die Frage muss einen Bezug zum Lernziel der Einheit haben und ohne die erst noch einzuführenden Begriffe bearbeitbar sein; vermeide Fangfragen.
@@ -104,6 +124,8 @@ Prüfe jede Folie einschließlich ihrer Notizen, bevor du die Vorlesung als fert
 
 - Aktiviert die erste inhaltliche Folie mit einer passenden Frage das Vorwissen, sind erwartbare Antworten und Auflösung in den Notizen ausgearbeitet und wird die Frage später nachvollziehbar beantwortet?
 - Sind neue Themenblöcke durch Abschnittsfolien mit passenden Zwischenüberschriften erkennbar, und bleibt die Position im Lernweg sichtbar?
+- Schließt jeder Themenblock mit einer Übungsfolie, deren Notizen Ablauf, Musterlösung und typische Fehler enthalten, und stimmt sie mit der genannten Aufgabe des Übungsblatts überein?
+- Nennt der Abschluss die Aufgaben für das Selbststudium, und kommt das Wiederholungsquiz weder in Folientext noch in Notizen vor?
 - Lassen sich die Notizen in ihrer Reihenfolge als durchgehendes Skript lesen, mit nachvollziehbaren Übergängen, begründeten Aussagen und passenden Rückverweisen?
 - Sind neue Begriffe, Abkürzungen, Symbole und relevante Codebezeichner eingeführt und kontextabhängige Bedeutungen lokal geklärt? Sind ausdrücklich einzeln nutzbare Folien für sich verständlich?
 - Sind Motivation, Bedeutung, Voraussetzungen und Folgerungen verständlich?

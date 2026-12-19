@@ -66,7 +66,7 @@ Nenne bei Literatur die Ausgabe und eine geprüfte Fundstelle, bei Datenblätter
 
 Konzepte klar und schrittweise aufbauen — von Grundlagen zu Anwendungen. Den in den Folien etablierten roten Faden (`[Ebene 1] → … → [Ebene n]`) konsistent fortführen.
 
-Beginne jede Vorlesungseinheit mit einer Frage, die das Vorwissen aktiviert und vorhandene Vorstellungen zum Thema herausfordert. Platzierung, Durchführung, vollständige Notizen und spätere Auflösung stehen in den [Folienregeln zur Einstiegsfrage](vorlesungen/AGENTS.md#aktivierende-einstiegsfrage-je-vorlesung).
+Folge beim Aufbau einer Vorlesungseinheit dem [Standardablauf](vorlesungen/AGENTS.md#aufbau-einer-vorlesungseinheit): Wiederholungsquiz zur vorherigen Einheit außerhalb der Folien, aktivierende Einstiegsfrage, zwei bis drei Themenblöcke mit jeweils abschließender Übungsaufgabe und ein Abschluss mit Aufgaben für das Selbststudium. Beginne jede Vorlesungseinheit mit einer Frage, die das Vorwissen aktiviert und vorhandene Vorstellungen zum Thema herausfordert. Platzierung, Durchführung, vollständige Notizen und spätere Auflösung stehen in den [Folienregeln zur Einstiegsfrage](vorlesungen/AGENTS.md#aktivierende-einstiegsfrage-je-vorlesung).
 
 Gliedere neue Themenblöcke durch [Abschnittsfolien mit sichtbarer Orientierung](vorlesungen/AGENTS.md#sichtbare-abschnitte-und-orientierung). Schreibe die zugehörigen Notizen über Foliengrenzen hinweg als zusammenhängendes Skript mit erklärenden Übergängen; die Folienregeln konkretisieren Aufbau und Prüfung des Leseflusses.
 

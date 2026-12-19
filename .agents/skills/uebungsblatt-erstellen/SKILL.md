@@ -88,7 +88,7 @@ Bereits beauftragte Änderungen direkt ausarbeiten; das Blatt nicht an einer Zwi
    Prüfen, dass Lösungen und Lösungskennzeichnungen nur in der Musterlösung erscheinen.
    Zusätzlich Aufgaben, Abbildungen, Formeln, Codeblöcke und Seitenumbrüche auf Vollständigkeit und Lesbarkeit prüfen.
    Eine bloße Existenzprüfung oder Suche nach dem Wort „Musterlösung“ reicht nicht aus.
-9. **Einbindung und Abschluss.** Bei Bedarf Kursübersicht auf die beiden vorgesehenen Ausgabepfade ergänzen.
+9. **Einbindung und Abschluss.** Bei Bedarf die passende Tabelle der Kursübersicht ergänzen: Übungsblätter unter „Vorlesung mit Übungen“, Laboranleitungen in der Labortabelle, jeweils mit beiden vorgesehenen Ausgabepfaden.
    `python3 scripts/build-materials.py all` als vollständigen Projektcheck ausführen.
    Änderungen, tatsächliche Prüfungen und verbleibende Grenzen knapp berichten.
 
@@ -118,7 +118,7 @@ Bereits beauftragte Änderungen direkt ausarbeiten; das Blatt nicht an einer Zwi
    Erwartungen für `starter` und `solution`. Nicht erfolgreiche Startertests
    benötigen zusätzlich zum Rückgabecode ein exakt passendes JSON-Testprotokoll.
    Ein unerwarteter Fehler darf nicht durch einen allgemeinen Fehlerstatus kaschiert werden.
-5. Verlinke im Blatt dasselbe Startcode-ZIP wie in der Kursübersicht:
+5. Verlinke im Blatt dasselbe Startcode-ZIP wie in der Labortabelle der Kursübersicht:
    `_site/labs/lab_NN_thema-startcode.zip` ist der öffentliche Build-Pfad.
    Aus einer `.qmd` direkt unter `labs/` lautet der relative Link `lab_NN_thema-startcode.zip`.
 6. Baue mit `python3 scripts/build-materials.py labs` bzw. abschließend `all`.

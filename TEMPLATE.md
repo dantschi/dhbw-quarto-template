@@ -31,13 +31,13 @@ Der obere, zusammenhängende Template-Teil ist durch `<!-- TODO TEMPLATE-TEIL BE
 3. Alle `[…]`-Platzhalter in `_quarto.yml`, im unteren Veranstaltungsteil der `README.md`, in `KURSPLAN.md` und in der ersten Vorlesung unter `vorlesungen/` (im Template `01_kickoff.qmd`) ersetzen. Den vorbereiteten Kursrahmen samt Lernzielen ausfüllen und Kursübersicht, Literatur, Tools sowie Glossar anpassen. Die ausführliche Planung und kursspezifische Abweichungen von den allgemeinen Regeln gehören in `KURSPLAN.md`; `AGENTS.md`, Bereichsregeln und Skills bleiben unverändert.
 4. Für die konkrete Kurswebsite den oberen Template-Block der README zwischen den TODO-Kommentaren vollständig einschließlich beider Markierungen löschen. Der Kursabschnitt ab `# [Modulname] ([Modulkürzel])` bleibt als Homepage erhalten; `index.qmd` behält seinen README-Include.
 5. Weitere Vorlesungen als `vorlesungen/0N_….qmd` anlegen (`format: revealjs`, jede Folie mit `## Titel`, Notizen in `::: notes`). Nach der Titelfolie mit einer [aktivierenden Vorwissensfrage](vorlesungen/AGENTS.md#aktivierende-einstiegsfrage-je-vorlesung) beginnen; die Einstiegsfrage passend zum jeweiligen Thema wählen und später auflösen.
-6. Übungsblätter als `labs/lab_NN_….qmd` anlegen (Vorlage: `labs/lab_template.qmd`).
+6. Übungsblätter als `labs/lab_NN_….qmd` anlegen (Vorlage: `labs/lab_template.qmd`). Die Kursübersicht führt Übungsblätter in der Tabelle „Vorlesung mit Übungen“ und Laboranleitungen in einer eigenen Labortabelle. Gibt es beide Arten, können die Übungsblätter in einem Unterordner wie `labs/uebungen/` liegen, damit sich ihre Nummern nicht mit denen der Labore überschneiden; Blätter mit Programmierprojekt bleiben direkt unter `labs/`.
 7. Design/Livefigures möglichst unverändert lassen.
 
 | Datei | Aktion |
 |-------|--------|
 | `_quarto.yml` | **Ersetzen:** `[Modulname]`, `[Modulkürzel]`, `[GITHUB-USER]`, `[REPO]` |
-| `README.md` | **Anpassen:** unteren Kursabschnitt mit Kursrahmen, Lernzielen, Einheiten-Tabelle, Literatur und Tools ausfüllen; oberen Template-Block samt TODO-Markierungen löschen |
+| `README.md` | **Anpassen:** unteren Kursabschnitt mit Kursrahmen, Lernzielen, den Tabellen für Vorlesung mit Übungen und gegebenenfalls Labor, Literatur und Tools ausfüllen; oberen Template-Block samt TODO-Markierungen löschen |
 | `KURSPLAN.md` | **Ausfüllen:** Grundlagen der Planung, Zeitbudget, Abdeckung des Modulhandbuchs, Einheiten, Selbststudium, Prüfungsbezug, kursspezifische Festlegungen und offene Punkte |
 | `GLOSSAR.md` | **Anpassen:** Template-Beispiele durch die im Kurs eingeführten Begriffe, Synonyme und API-Zuordnungen ersetzen |
 | `index.qmd` | **Beibehalten:** `{{< include README.md >}}` übernimmt die gesamte aktuelle README |
@@ -172,7 +172,7 @@ Ein öffentliches Git-Repository macht auch `solution/` lesbar. Getrennte ZIPs u
 Enthält ein Kurs kein Programmierprojekt, entfernen Sie das Beispiel vollständig, damit keine Verweise ins Leere zeigen:
 
 1. `labs/lab_02_suchen.qmd` und den Ordner `code/labs/lab_02_suchen/` löschen.
-2. In der Kursübersicht der `README.md` die Beispielzeile mit den Links auf `lab_02_suchen` ersetzen; ohne Programmierprojekte kann die Spalte „Startcode“ samt Hinweis entfallen, ebenso der Abschnitt „Programmieraufgaben mit Startcode“ der Homepage. Die übrigen Erwähnungen stehen im oberen Template-Teil und entfallen mit ihm.
+2. In der Labortabelle der `README.md` die Beispielzeile mit den Links auf `lab_02_suchen` ersetzen. Ohne Labor entfallen die Labortabelle und der Abschnitt „Programmieraufgaben mit Startcode“ der Homepage; hat das Labor keine Programmieraufgaben, entfällt nur die Spalte „Startcode“ samt diesem Abschnitt. Die übrigen Erwähnungen stehen im oberen Template-Teil und entfallen mit ihm.
 3. Das Beispielprüfpaket `.agents/skills/material-review/examples/pruefpaket-lab-02-suchen.md` löschen und die Verweise darauf in `.agents/skills/material-review/SKILL.md` und `.agents/skills/material-review/references/pruefpaket-vorlage.md` entfernen.
 4. Den Hinweis „Beispiel: lab_02_suchen.qmd“ im Kommentar von `labs/lab_template.qmd` entfernen und in diesem Dokument die als Beispiel gekennzeichneten Verweise auf `lab_02_suchen` streichen.
 5. Python 3.12 in GitHub Actions und `tests/test_programming_labs.py` beibehalten: Build-Skripte und Tests benötigen Python, und die Tests arbeiten mit eigenen Testdaten.

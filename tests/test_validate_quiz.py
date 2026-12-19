@@ -146,7 +146,8 @@ class ValidateQuizTests(unittest.TestCase):
         hint = "¬ steht für den Überstrich."
         row = valid_question()
         row[0] = f"{hint} " + "x" * quiz.MAX_QUESTION
-        _, errors = quiz.validate_file(self.write([quiz.HEADER, row]))
+        with mock.patch.object(quiz, "FIXED_NOTATION_HINTS", ()):
+            _, errors = quiz.validate_file(self.write([quiz.HEADER, row]))
         self.assertTrue(any("Fragetext hat" in e for e in errors), "ohne Konfiguration zählt der Hinweis mit")
         with mock.patch.object(quiz, "FIXED_NOTATION_HINTS", (hint,)):
             self.assertEqual(quiz.validate_file(self.write([quiz.HEADER, row])), (1, []))
@@ -169,9 +170,12 @@ class ValidateQuizTests(unittest.TestCase):
         self.assertEqual(len(errors), 1)
         self.assertIn(f"zusammen {quiz.MAX_TOTAL + 1} Zeichen", errors[0])
 
-    def test_default_limits_for_answer_time(self):
-        self.assertEqual((quiz.MAX_QUESTION, quiz.MAX_OPTION, quiz.MAX_TOTAL), (120, 60, 300))
+    def test_limits_default_to_course_constants(self):
+        # Kurse dürfen die Standardwerte ändern; Limits() und CLI folgen ihnen.
+        self.assertEqual(tuple(quiz.Limits()), (quiz.MAX_QUESTION, quiz.MAX_OPTION, quiz.MAX_TOTAL))
+        self.assertTrue(all(value > 0 for value in quiz.Limits()))
 
+    @mock.patch.multiple(quiz, MAX_QUESTION=120, MAX_OPTION=60, MAX_TOTAL=300)
     def test_custom_limits_via_argument_and_cli(self):
         row = valid_question()
         row[0] = "x" * 100
@@ -192,7 +196,8 @@ class ValidateQuizTests(unittest.TestCase):
         hint = "(␣ steht für ein Leerzeichen)"
         row = valid_question()
         row[0] = "x" * quiz.MAX_QUESTION + " " + hint
-        _, errors = quiz.validate_file(self.write([quiz.HEADER, row]))
+        with mock.patch.object(quiz, "FIXED_NOTATION_HINTS", ()):
+            _, errors = quiz.validate_file(self.write([quiz.HEADER, row]))
         self.assertTrue(any("Fragetext hat" in e for e in errors))
         with mock.patch.object(quiz, "FIXED_NOTATION_HINTS", (hint,)):
             self.assertEqual(quiz.validate_file(self.write([quiz.HEADER, row])), (1, []))

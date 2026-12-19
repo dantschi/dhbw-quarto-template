@@ -82,7 +82,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-dce568491d0ca9dae8662c019ccf0adc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0398216449e2052725fd7f3f8762c8ad.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -207,10 +207,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <td>QuizAcademy-CSV mit Formatvalidator sowie Regeln für Verständnis, Transfer und angemessenen Anspruch.</td>
 </tr>
 <tr class="odd">
+<td>Kursplanung</td>
+<td><code>KURSPLAN.md</code> für die ausführliche Planung und kursspezifische Festlegungen; die Startseite zeigt die Kurzfassung.</td>
+</tr>
+<tr class="even">
 <td>KI-Unterstützung</td>
 <td>Toolübergreifende <code>AGENTS.md</code>-Regeln, Fachregeln, Kursglossar und sechs Aufgaben-Skills.</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Gemeinsamer Build</td>
 <td>Versionsgebundene Werkzeuge für Cloud und GitHub Actions; Veröffentlichung erst nach erfolgreicher Prüfung.</td>
 </tr>
@@ -221,7 +225,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="so-funktioniert-der-ablauf" class="level2">
 <h2 class="anchored" data-anchor-id="so-funktioniert-der-ablauf">So funktioniert der Ablauf</h2>
 <ol type="1">
-<li>Kursrahmen, Lernziele und Begriffsfestlegungen in der unteren Homepage-Vorlage und in <a href="GLOSSAR.md">GLOSSAR.md</a> pflegen.</li>
+<li>Kursrahmen, Lernziele und Begriffsfestlegungen in der unteren Homepage-Vorlage und in <a href="GLOSSAR.md">GLOSSAR.md</a> pflegen; die ausführliche Planung und kursspezifische Festlegungen gehören in <a href="KURSPLAN.md">KURSPLAN.md</a>.</li>
 <li>Folien, Lernnotizen, Übungen und Quizfragen aus diesen Vorgaben entwickeln. Die <a href="AGENTS.md">Projektregeln</a> und <a href="FACHREGELN.md">Fachregeln</a> unterstützen konsistente, fachlich geprüfte Inhalte.</li>
 <li>Den gemeinsamen Build ausführen. Er erzeugt Website, Handouts, beide Übungsblattfassungen und vorhandene Startcode-Pakete zunächst in einem frischen Arbeitsverzeichnis. Nur ein vollständig erfolgreicher Lauf übernimmt die angeforderten Ergebnisse.</li>
 <li>Frische Ausgaben fachlich und visuell prüfen. Die veröffentlichbaren Materialien liegen in <code>_site/</code>; ein erfolgreicher Build allein belegt keine didaktische Qualität.</li>
@@ -295,7 +299,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>Nutzen Sie den Skill <code>einheit-erstellen</code> für eine 90-minütige Einheit zu synchronen Automaten. Übernehmen Sie Vorkenntnisse und technische Annahmen aus dem Kurskontext. Erhalten Sie bei der Überarbeitung vorhandene Struktur und Inhalte.</p>
 </blockquote>
 <p>Die automatische Skill-Erkennung hängt vom KI-Tool ab. Falls nötig, geben Sie die Anleitung ausdrücklich vor: „Lesen Sie <code>.agents/skills/einheit-erstellen/SKILL.md</code> und bearbeiten Sie meinen Auftrag nach diesem Ablauf.“ Befehle aus den Anleitungen werden im Repository-Stamm ausgeführt.</p>
-<p>Dokumentieren Sie Modul, Semester, Vorkenntnisse, Lernziele, Zeitbudget und gegebenenfalls Sprache, Hardware und Zeitmodell im Abschnitt „Kursrahmen und Lernziele“ der untenstehenden Homepage-Vorlage. Bereits bekannte Angaben werden übernommen; die Skills fragen nur entscheidende Lücken nach. Größere didaktische Umstrukturierungen werden standardmäßig begründet vorgeschlagen. Ein Review ändert ohne Korrekturauftrag keine Materialien; ein erfolgreicher Build ersetzt keine fachliche Prüfung.</p>
+<p>Dokumentieren Sie Modul, Semester, Vorkenntnisse, Lernziele, Zeitbudget und gegebenenfalls Sprache, Hardware und Zeitmodell im Abschnitt „Kursrahmen und Lernziele“ der untenstehenden Homepage-Vorlage; die ausführliche Planung und kursspezifische Abweichungen von den allgemeinen Regeln halten Sie in <a href="KURSPLAN.md">KURSPLAN.md</a> fest. Bereits bekannte Angaben werden übernommen; die Skills fragen nur entscheidende Lücken nach. Größere didaktische Umstrukturierungen werden standardmäßig begründet vorgeschlagen. Ein Review ändert ohne Korrekturauftrag keine Materialien; ein erfolgreicher Build ersetzt keine fachliche Prüfung.</p>
 <p>Weitere Hinweise einschließlich des CSV-Validators stehen unter <a href="TEMPLATE.md#projekt-skills-verwenden">Projekt-Skills verwenden</a>.</p>
 <p>Für einen größeren Review können Sie ein <a href=".agents/skills/material-review/references/pruefpaket-vorlage.md">abgegrenztes Prüfpaket</a> verwenden. Es hält Materialien, Lernziele, Voraussetzungen und Prüfgrenzen fest und ermöglicht getrennte fachliche und didaktische Prüfblicke ohne bisherigen Chatverlauf, sofern das KI-Tool dies unterstützt. Ein <a href=".agents/skills/material-review/examples/pruefpaket-lab-02-suchen.md">ausgefülltes Beispiel</a> liegt bei.</p>
 <p>Die Skills berücksichtigen außerdem <a href="TEMPLATE.md#aufgaben-für-verständnis-und-prüfungsvorbereitung">Verständnis, Folienabstand und Prüfungsvorbereitung</a>: eigenständige Denkschritte, passende Hilfen und einen abgestuften Anspruch. Die Einschätzung richtet sich nach Lernzielen und vorhandenen Prüfungsvorgaben; tatsächliche Bearbeitungszeiten und Rückmeldungen helfen bei der Kalibrierung.</p>

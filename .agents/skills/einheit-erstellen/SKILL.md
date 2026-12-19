@@ -40,6 +40,9 @@ Eine reine Ausgabeprüfung oder kleine technische Änderung strukturiert eine be
    eingeführte Begriffe auch in Folientext, Lernnotizen und Codeerklärungen konsistent weiterführen.
    Bestehende Nutzeränderungen beachten und den konkret beauftragten Umfang abgrenzen.
 2. **Lernweg festlegen.** Wenige beobachtbare Lernziele mit einer passenden Übung oder Verständnisprüfung verbinden.
+   Die Einheit nach dem [Standardablauf](../../../vorlesungen/AGENTS.md#aufbau-einer-vorlesungseinheit) gliedern: Einstiegsfrage, zwei bis drei Themenblöcke,
+   die jeweils mit einer Übungsfolie „Übung A: …“ usw. schließen, und ein Abschluss mit Auflösung, Zusammenfassung und Folie zum Selbststudium.
+   Das Wiederholungsquiz zur vorherigen Einheit läuft vor den Folien und wird weder im Folientext noch in den Notizen erwähnt.
    Als erste inhaltliche Folie nach dem Titel und vor Agenda/Lernzielen eine [aktivierende Einstiegsfrage](../../../vorlesungen/AGENTS.md#aktivierende-einstiegsfrage-je-vorlesung) vorsehen,
    die mit dokumentiertem Vorwissen oder Alltagserfahrung eine begründete Vermutung, Vorhersage oder Entscheidung ermöglicht.
    Denk-/Austauschphase und das Sammeln begründeter Antworten im Zeitbudget berücksichtigen; die Antwort auf der Einstiegsfolie offenlassen.
@@ -69,6 +72,8 @@ Eine reine Ausgabeprüfung oder kleine technische Änderung strukturiert eine be
    Bearbeitbare Quellen und nötige Erzeugungsskripte erhalten; Aussagen mit Folientext und Notizen abgleichen.
    Quantitative Zeitdiagramme und Kurven aus dem Modell ableiten und fachlich prüfen.
 7. **Einbindung pflegen.** Kursübersicht und Verweise bei Bedarf um die konkrete Einheit ergänzen.
+   Übungsfolien und zugehöriges Übungsblatt abgleichen: gleiche Aufgabenstellung, Nummer und Reihenfolge der Präsenzaufgaben.
+   Ein fehlendes Übungsblatt bzw. Quiz zur Einheit mit [uebungsblatt-erstellen](../uebungsblatt-erstellen/SKILL.md) bzw. [quiz-erstellen](../quiz-erstellen/SKILL.md) anlegen, wenn der Auftrag es umfasst; sonst als offen berichten.
    Bestehende Theme-, Profil- und Extension-Konventionen beibehalten.
 8. **Rendern und korrigieren.** Aus dem Repository-Stamm die gemeinsame Umgebung aktivieren:
 
@@ -98,6 +103,8 @@ Eine reine Ausgabeprüfung oder kleine technische Änderung strukturiert eine be
 - Hat jede Folie verständliche, vollständige und fachlich konsistente Notizen?
 - Orientieren Abschnittsfolien vor größeren Themenblöcken sichtbar im Lernweg, und lesen sich die Notizen zusammen als fortlaufendes Skript?
 - Ist die Einstiegsfrage passend zum Vorwissen platziert, in den Notizen vollständig ausgearbeitet und später beantwortet?
+- Schließt jeder Themenblock mit einer Übung, die zur Aufgabe des Übungsblatts passt, und nennt der Abschluss die Aufgaben für das Selbststudium?
+- Kommt das Wiederholungsquiz weder in Folientext noch in Notizen vor?
 - Stimmen Aussagen, Code, Rechnungen und Diagramme unter den dokumentierten Annahmen überein?
 - Sind UTF-8 ohne BOM, Formeln, Kontraste, Beschriftungen und Verweise geprüft?
 - Sind Folien und Handout frisch erzeugt und visuell geprüft oder konkrete Prüfgrenzen offengelegt?

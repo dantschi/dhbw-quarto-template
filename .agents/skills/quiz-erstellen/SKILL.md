@@ -16,7 +16,7 @@ Beachte besonders [Verständnis, Transfer und Prüfungsvorbereitung](../../../AG
 ## Benötigte Eingaben
 
 - Zugehörige Vorlesungsquellen und Lernziele bzw. gewünschte Themen und Vorkenntnisse.
-- Ziel-CSV oder gewünschte neue Datei unter `quizacademy/`; bei neuen Quizzen die gewünschte Fragenzahl und das Niveau, soweit vorgegeben.
+- Ziel-CSV oder gewünschte neue Datei unter `quizacademy/`; bei neuen Quizzen die gewünschte Fragenzahl und das Niveau, soweit vorgegeben. Das Quiz zu Einheit NN heißt `quizacademy/einheit_NN.csv` und läuft als [Wiederholungsquiz](../../../quizacademy/AGENTS.md#einsatz-als-wiederholungsquiz) zu Beginn der folgenden Einheit; ergänze dafür keine Hinweise in Folien oder Lernnotizen.
 - Relevante Modellannahmen, beispielsweise Wortbreite, Sprachstandard, Anfangszustand, Controller oder Scheduling-Modell.
 - Tatsächlich dokumentierte Prüfungsform und verfügbare Aufgabenbeispiele sowie vorhandene studentische Rückmeldungen oder Bearbeitungszeiten, soweit vorhanden. Fehlende Daten rechtfertigen keine erfundenen Prüfungsvorgaben oder Schwierigkeitsgarantien.
 

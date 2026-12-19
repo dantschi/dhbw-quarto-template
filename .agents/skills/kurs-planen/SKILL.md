@@ -53,6 +53,9 @@ Wenn eine solche Umstrukturierung bereits beauftragt ist, sie vollständig ausar
 4. **Einheitenfolge planen.** Von Voraussetzungen zu Anwendung und Transfer führen.
    An authentischen IT-/EIT-Anwendungsfällen orientieren, soweit sie zu den Lernzielen passen.
    Pro Einheit Thema, Voraussetzungen, Ziele, Kerninhalte und Übungs-/Prüfidee festhalten.
+   Jede Einheit nach dem [Standardablauf](../../../vorlesungen/AGENTS.md#aufbau-einer-vorlesungseinheit) planen: Wiederholungsquiz zur vorherigen Einheit außerhalb der Folien,
+   Einstiegsfrage, zwei bis drei Themenblöcke mit jeweils abschließender Übung (Übung A, B, …), Abschluss mit Aufgaben für das Selbststudium;
+   die Zeiten je Phase und die Zuordnung von Übungen, Übungsblatt und Quiz in `KURSPLAN.md` festhalten. Abweichungen als kursspezifische Festlegung begründen.
    Für jede Vorlesung eine [aktivierende Einstiegsfrage](../../../vorlesungen/AGENTS.md#aktivierende-einstiegsfrage-je-vorlesung) aus dokumentiertem Vorwissen oder Alltagserfahrung
    sowie ihre spätere fachliche Auflösung einplanen; Zeit für Denken, Austausch und begründete Antworten berücksichtigen.
    Eigenständige Denkschritte und eine gestufte Übungsfolge nach den [Didaktikregeln](../../../AGENTS.md#verständnis-transfer-und-prüfungsvorbereitung) planen;

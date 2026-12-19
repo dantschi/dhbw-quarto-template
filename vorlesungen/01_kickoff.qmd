@@ -23,68 +23,104 @@ Die fachliche Auflösung hängt von diesen Anforderungen ab. In einem didaktisch
 
 ## Willkommen zur [Modulkürzel]
 
-- Modul: **[Modulname]**
-- Fokus: **[Schwerpunkt / Themenfeld]**
+- Modul: [Modulname]
+- Fokus: [Schwerpunkt / Themenfeld]
 - Zielgruppe: [Zielgruppe, z. B. Bachelor …]
 
 ::: notes
-Kurzer Begrüßungstext und organisatorischer Einstieg. Lernziele und Semesterrahmen kurz einordnen.
+In der ersten Einheit steht nach der Einstiegsfrage die Kursorganisation: Begrüßung, Einordnung des Moduls in das Studium und die Rahmenbedingungen aus dem Kursrahmen, etwa Präsenz- und Selbstlernzeit sowie Prüfungsform. [Begrüßungstext und organisatorischen Einstieg an den Kurs anpassen.]
 :::
 
 ## Was Sie erwarten können
 
-1. [Themenblock 1]
-2. [Themenblock 2]
-3. [Themenblock 3]
-4. [Themenblock 4]
+Roter Faden: [Ebene 1] → [Ebene 2] → [Ebene 3] → [Ebene 4]
+
+Jede Einheit: Einstiegsfrage, Themenblöcke mit Übung, Abschluss mit Aufgaben für das Selbststudium
 
 ::: notes
-Roten Faden des Semesters skizzieren und Erwartungen an Vorbereitung sowie Mitarbeit klären.
+Der rote Faden zeigt, wie die Themen des Semesters aufeinander aufbauen; [an einem kurzen Beispiel aus dem Modul veranschaulichen]. Alle Einheiten folgen demselben Ablauf: Eine Einstiegsfrage knüpft an Ihr Vorwissen an. Danach folgen zwei bis drei Themenblöcke, die jeweils mit einer Übungsaufgabe enden; diese Aufgaben stehen auch auf dem Übungsblatt der Einheit. Zum Abschluss wird die Einstiegsfrage beantwortet, und Sie erhalten weitere Aufgaben des Übungsblatts für das Selbststudium.
 :::
 
-## Didaktischer Aufbau
+## Werkzeuge und Literatur
 
-Wir bauen Verständnis Schicht für Schicht auf:
-
-$$\text{[Ebene 1]} \rightarrow \text{[Ebene 2]} \rightarrow \text{[Ebene 3]} \rightarrow \text{[Ebene 4]}$$
+- [Tool 1] – [Einsatz im Kurs]
+- [Tool 2] – [Einsatz im Kurs]
+- [Autor:innen]: *[Werktitel]*
 
 ::: notes
-Diesen Aufbau als roten Faden etablieren und an einem kurzen Beispiel aus dem Modul veranschaulichen.
+Wichtigste Werkzeuge kurz zeigen; die Studierenden sollen sie bis zur ersten Übung mit Werkzeug einrichten. Die zentrale Literatur vorstellen und empfehlen, parallel zur Vorlesung zu lesen. [An Kurs-Tools und Literatur aus der README anpassen.]
+:::
+
+## Abschnitt 1: [Thema des ersten Themenblocks]
+
+Bisher: [Vorwissen bzw. Ergebnis der Einstiegsfrage]
+
+Frage dieses Abschnitts: [Leitfrage des Themenblocks]
+
+::: notes
+Die Abschnittsfolie eröffnet den ersten Themenblock wie ein kurzer Kapitelanfang: Sie verbindet das, was bereits feststeht, mit dem neuen Problem und erläutert, warum es für das Lernziel wichtig ist. [Übergang aus der Einstiegsfrage in das erste Thema ausformulieren.]
 :::
 
 ## Beispiel: Übersicht
 
 ```{mermaid}
 %%| fig-width: 3.5
-%%{init: {'theme': 'base', 'themeVariables': {'background': '#FFFFFF', 'primaryColor': '#FFFFFF', 'primaryBorderColor': '#E5E5EA', 'primaryTextColor': '#1D1D1F', 'lineColor': '#86868B', 'secondaryColor': '#F5F5F7', 'tertiaryColor': '#FFFFFF', 'mainBkg': '#FFFFFF', 'nodeBorder': '#E5E5EA', 'clusterBkg': '#F5F5F7', 'clusterBorder': '#E5E5EA', 'titleColor': '#1D1D1F', 'edgeLabelBackground': '#FFFFFF'}}}%%
+%%{init: {'theme': 'base', 'themeVariables': {'background': '#FFFFFF', 'primaryColor': '#FFFFFF', 'primaryBorderColor': '#656D76', 'primaryTextColor': '#1D1D1F', 'lineColor': '#656D76', 'secondaryColor': '#F5F5F7', 'tertiaryColor': '#FFFFFF', 'mainBkg': '#FFFFFF', 'nodeBorder': '#656D76', 'clusterBkg': '#F5F5F7', 'clusterBorder': '#656D76', 'titleColor': '#1D1D1F', 'edgeLabelBackground': '#FFFFFF'}}}%%
 graph LR
   A[Konzept A] --> B[Konzept B]
   B --> C[Konzept C]
-  style A fill:#FFFFFF,stroke:#E5E5EA,stroke-width:1.5px
-  style B fill:#FFFFFF,stroke:#E2001A,stroke-width:2px !important
-  style C fill:#FFFFFF,stroke:#E5E5EA,stroke-width:1.5px
+  style B fill:#FFFFFF,stroke:#E2001A,stroke-width:2px !important;
 ```
 
 ::: notes
-Betonen, dass dies eine vereinfachte Übersicht ist. Später mit detaillierteren Darstellungen gegenüberstellen.
+Eine vereinfachte Übersicht über die Konzepte des ersten Themenblocks; das rot umrandete Konzept B steht im Mittelpunkt. [Durch die fachlichen Inhaltsfolien des Blocks ersetzen und später mit detaillierteren Darstellungen verbinden.]
 :::
 
-## Tools im Kurs
+## Übung A: [Thema]
 
-- **[Tool 1]** – [Beschreibung/Tools]
-- **[Tool 2]** – [Beschreibung/Tools]
+**Übungsblatt 1, Aufgabe 1** · Bearbeitung [x] min · Besprechung [y] min
+
+[Aufgabenstellung wie auf dem Übungsblatt]
 
 ::: notes
-Wichtigste Tools kurz zeigen. Studierende sollen sie früh einrichten bzw. bookmarken.
+*Ablauf:* [Einzel- oder Partnerarbeit, Hilfsmittel, Vorgehen für Schnelle.] Die Übung schließt den ersten Themenblock ab und verlangt den eigenständigen Denkschritt seines Lernziels.
+
+*Musterlösung:* [Vollständige Lösung mit Rechenweg bzw. Begründung, übereinstimmend mit der Musterlösung von Aufgabe 1.]
+
+*Typische Fehler:* [Erwartbare Fehlannahmen und wie sie in der Besprechung aufgegriffen werden.]
 :::
 
-## Literatur
+## Abschnitt 2: [Thema des zweiten Themenblocks]
 
-**[Autor:innen]**  
-*[Werktitel]*
+Bisher: [Ergebnis von Abschnitt 1]
+
+Frage dieses Abschnitts: [Leitfrage des Themenblocks]
 
 ::: notes
-Zentrale Referenz vorstellen und empfehlen, parallel zur Vorlesung zu lesen.
+[Übergang vom ersten zum zweiten Themenblock: Welche Frage bleibt nach Übung A offen, und warum führt sie zum neuen Thema?]
+:::
+
+## [Inhaltsfolie zu Abschnitt 2]
+
+- [Kernaussage]
+- [Beispiel]
+
+::: notes
+[Fachliche Erklärung als zusammenhängender Lerntext gemäß den Folienregeln.]
+:::
+
+## Übung B: [Thema]
+
+**Übungsblatt 1, Aufgabe 2** · Bearbeitung [x] min · Besprechung [y] min
+
+[Aufgabenstellung wie auf dem Übungsblatt]
+
+::: notes
+*Ablauf:* [Vorgehen und Zeit.] Die Übung schließt den zweiten Themenblock ab.
+
+*Musterlösung:* [Vollständige Lösung, übereinstimmend mit der Musterlösung von Aufgabe 2.]
+
+*Typische Fehler:* [Erwartbare Fehlannahmen.]
 :::
 
 ## Zurück zur Einstiegsfrage
@@ -102,12 +138,22 @@ Ein Programm ist für eine technische Aufgabe geeignet, wenn es die für diese A
 Vergleichen Sie diese Begründung mit den zu Beginn gesammelten Vermutungen. Die Vorstellung „Richtig gerechnet bedeutet für jede Aufgabe geeignet“ wird dadurch eingegrenzt; die Vermutung „Es hängt von der Aufgabe ab“ erhält eine konkrete Begründung. Die Frage bildet im Template eine allgemeine Brücke zu technischen Lernzielen. Ersetzen Sie Frage und Auflösung beim Ableiten eines konkreten Kurses durch ein Beispiel, das dessen fachlichen Lernweg tatsächlich aufgreift.
 :::
 
-## Nächste Schritte
+## Zusammenfassung
 
-- Organisationsfragen klären
-- Materialien / Tools einrichten
-- Erste Übungen vorbereiten
+- [Kernaussage aus Abschnitt 1]
+- [Kernaussage aus Abschnitt 2]
 
 ::: notes
-Raum für Fragen lassen. Auf OER-Lizenz (CC BY 4.0) und die Kurswebsite hinweisen.
+Die Zusammenfassung hält die wichtigsten Ergebnisse der Einheit in wenigen Sätzen fest und verbindet sie mit dem roten Faden. [Kernaussagen der Einheit ausformulieren.]
+:::
+
+## Selbststudium bis Einheit 2
+
+Übungsblatt 1, Aufgabe 3 (etwa [Umfang])
+
+- Werkzeuge einrichten: [Tool 1], [Tool 2]
+- Folien und Handout nacharbeiten
+
+::: notes
+Für das Selbststudium bis zur nächsten Einheit ist Aufgabe 3 des Übungsblatts 1 vorgesehen; planen Sie dafür etwa [Umfang] ein. Bearbeiten Sie die Aufgabe zuerst ohne Musterlösung; diese steht auf der Kurswebsite. Richten Sie außerdem die Werkzeuge des Kurses ein. Raum für Fragen lassen und auf die OER-Lizenz (CC BY 4.0) und die Kurswebsite hinweisen.
 :::

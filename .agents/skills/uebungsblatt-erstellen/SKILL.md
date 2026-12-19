@@ -44,6 +44,12 @@ Bereits beauftragte Änderungen direkt ausarbeiten; das Blatt nicht an einer Zwi
    Bearbeitung und Besprechung realistisch schätzen; Vorkenntnisse, Denk-/Rechenschritte, Hilfen und typische Fehlannahmen berücksichtigen.
 2. **Kanonische Quelle anlegen.** Die Vorlage nach `labs/lab_NN_thema.qmd` übernehmen oder das bestehende Blatt bearbeiten.
    Eine freie Nummer passend zum Kurs verwenden; Blatt und PDF-Musterlösung bleiben in derselben Quarto-Quelle.
+   Ein Übungsblatt zu einer Vorlesungseinheit trägt deren Nummer und folgt dem [Aufbau einer Vorlesungseinheit](../../../vorlesungen/AGENTS.md#aufbau-einer-vorlesungseinheit):
+   Die Zielsetzung nennt die Einheit und teilt die Aufgaben ein. Zuerst stehen die Übungen der Vorlesung in derselben Reihenfolge,
+   gekennzeichnet als „(Übung A)“, „(Übung B)“ usw. und mit derselben Aufgabenstellung wie auf der Übungsfolie.
+   Danach folgen Aufgaben für das Selbststudium, gekennzeichnet als „(Selbststudium)“: neue Situationen, Fehlersuche oder prüfungsnahe Aufgaben, die über das Nachrechnen der Vorlesungsübungen hinausgehen.
+   Im Profil `solution` stehen die Musterlösungen aller Aufgaben und eine Tabelle „Hinweise für Lehrende“ mit Lernziel, eigenständigem Denkschritt, Einordnung und geschätzter Zeit je Aufgabe.
+   Laboranleitungen folgen diesem Aufbau nicht; für sie gelten die Laborplanung im Kursplan und gegebenenfalls die [Regeln für Codeprojekte](../../../code/labs/AGENTS.md).
    Bei Programmieraufgaben gehört der Referenzcode zum Material und muss mit der PDF-Musterlösung übereinstimmen.
 3. **Aufgaben formulieren.** Voraussetzungen, benötigte Hilfsmittel, Eingaben und erwartete Arbeitsergebnisse angeben.
    Relevante Randbedingungen, Darstellungen und Bewertungskriterien verständlich beschreiben.

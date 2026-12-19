@@ -18,12 +18,14 @@ Verbindliche Vorgaben, didaktische Entscheidungen und Annahmen bleiben untersche
 
 [Anzahl der Einheiten, Unterrichtseinheiten je Einheit, Dauer ohne Pausen; Annahmen kennzeichnen.]
 
+Jede Einheit folgt dem [Standardablauf](vorlesungen/AGENTS.md#aufbau-einer-vorlesungseinheit); Abweichungen stehen unter [Kursspezifische Festlegungen](#kursspezifische-festlegungen).
+
 | Phase | Dauer | Inhalt |
 |-------|------:|--------|
-| [Wiederholungsquiz] | [min] | [Ablauf, Antwortzeit je Quizfrage] |
-| Einstiegsfrage | [min] | Aktivierende Frage zum neuen Thema; Auflösung im Verlauf oder im Abschluss |
-| [Theorie mit eingestreuten Übungen] | [min] | [Blöcke aus Erklärung und Übung mit Besprechung] |
-| [Abschluss] | [min] | [Rückgriff auf die Einstiegsfrage, Zusammenfassung, Hinweis auf das Übungsblatt] |
+| Wiederholungsquiz | [min] | [Anzahl] Fragen zur vorherigen Einheit in QuizAcademy (`quizacademy/einheit_NN.csv` der vorherigen Einheit), [Antwortzeit] je Frage, anschließend kurze Besprechung häufiger Fehler; läuft vor den Folien und wird dort nicht erwähnt. In Einheit 1 stattdessen Kursorganisation. |
+| Einstiegsfrage | [min] | Aktivierende Frage zum neuen Thema; Antworten mit Begründung sammeln, Auflösung im Verlauf oder im Abschluss |
+| Themenblöcke | [min] | Zwei bis drei Blöcke aus Erarbeitung und abschließender Übung (Übung A, B, …) mit Besprechung |
+| Abschluss | [min] | Auflösung der Einstiegsfrage, Zusammenfassung, Aufgaben des Übungsblatts für das Selbststudium |
 
 ## Abdeckung des Modulhandbuchs
 
@@ -43,10 +45,9 @@ Verbindliche Vorgaben, didaktische Entscheidungen und Annahmen bleiben untersche
 
 - Lernziele: [zwei bis vier beobachtbare Lernziele]
 - Einstiegsfrage: [Frage, erwartete Vorstellungen, spätere Auflösung]
-- Ablauf: [Blöcke mit geschätzten Minuten]
-- Übungen in der Präsenz: [Aufgabe je Lernziel]
-- Übungsblatt: [Datei, Umfang für das Selbststudium]
-- Quiz: [Themen, Datei]
+- Themenblöcke: [Block 1 mit Übung A, Block 2 mit Übung B, gegebenenfalls Block 3 mit Übung C; jeweils Erarbeitung und Übung in Minuten]
+- Übungsblatt: [`labs/lab_01_thema.qmd`; Aufgaben 1 bis 2 als Übung A und B, Aufgabe 3 für das Selbststudium, Umfang]
+- Quiz: [Themen; `quizacademy/einheit_01.csv`, eingesetzt zu Beginn von Einheit 2]
 - Literatur: [geprüfte Fundstellen]
 
 ## Selbststudium

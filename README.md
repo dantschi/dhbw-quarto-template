@@ -13,7 +13,7 @@ Dies ist ein inoffizielles Dozenten-Template, keine offizielle DHBW-Software.
 | Bereich | Funktion |
 |---------|----------|
 | Kurswebsite | `index.qmd` übernimmt den Inhalt dieser README als Startseite. |
-| Vorlesungen | Reveal.js-Folien mit vollständigen Lernnotizen, aktivierender Einstiegsfrage und späterer Auflösung. |
+| Vorlesungen | Reveal.js-Folien mit vollständigen Lernnotizen in festem Ablauf: aktivierende Einstiegsfrage, Themenblöcke mit abschließender Übung, Abschluss mit Selbststudium; ein Wiederholungsquiz läuft außerhalb der Folien. |
 | Handouts | PDF mit Folieninhalt und zugehörigen Lernnotizen. |
 | Übungsblätter | Gemeinsame Quarto-Quelle für Studierenden-PDF und getrennte Musterlösung. |
 | Programmieraufgaben | Optionaler Startcode, Referenzlösung und Tests; geprüftes Startcode-ZIP als Download. |

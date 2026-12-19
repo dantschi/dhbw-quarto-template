@@ -9,16 +9,21 @@ subtitle: "[Modulname] ([Modulkürzel])"
 
 ## Zielsetzung
 
-[Kurzbeschreibung: Was sollen die Studierenden in diesem Übungsblatt üben?]
+Dieses Übungsblatt gehört zu Einheit 1 „[Thema der Einheit]“. [Kurzbeschreibung: Was sollen die Studierenden üben?]
 
-## Aufgabe 1: [Aufgabentitel]
+- Aufgaben 1 und 2 werden in der Vorlesung als Übung A und Übung B bearbeitet und besprochen.
+- Aufgabe 3 ist für das Selbststudium bis Einheit 2 vorgesehen (etwa [Umfang gemäß Kursrahmen]).
+
+[Zugelassene Hilfsmittel und Festlegungen, etwa Zahlendarstellung, Notation oder Modellannahmen.]
+
+## Aufgabe 1: [Aufgabentitel] (Übung A)
 
 <!-- Bei Programmieraufgaben: Startcode-ZIP verlinken, zu bearbeitende Dateien
      und TODO-IDs nennen; Sprache/Version, Startbefehle und erwarteten
      Ausgangszustand angeben. Beispiel: lab_02_suchen.qmd.
      Die Paketkonventionen stehen in code/labs/AGENTS.md und TEMPLATE.md. -->
 
-[Aufgabenstellung]
+[Aufgabenstellung wie auf der Übungsfolie „Übung A“]
 
 ::: {.content-visible when-profile="solution"}
 **Musterlösung Aufgabe 1**
@@ -26,12 +31,32 @@ subtitle: "[Modulname] ([Modulkürzel])"
 [Lösungstext — erscheint nur mit `--profile solution`]
 :::
 
-## Aufgabe 2: [Aufgabentitel]
+## Aufgabe 2: [Aufgabentitel] (Übung B)
 
-[Aufgabenstellung]
+[Aufgabenstellung wie auf der Übungsfolie „Übung B“]
 
 ::: {.content-visible when-profile="solution"}
 **Musterlösung Aufgabe 2**
 
 [Lösungstext]
+:::
+
+## Aufgabe 3: [Aufgabentitel] (Selbststudium)
+
+[Aufgabenstellung: neue Situation, Fehlersuche oder prüfungsnahe Aufgabe zu den Lernzielen der Einheit]
+
+::: {.content-visible when-profile="solution"}
+**Musterlösung Aufgabe 3**
+
+[Lösungstext mit Rechenweg bzw. Begründung und typischen Fehlannahmen]
+:::
+
+::: {.content-visible when-profile="solution"}
+## Hinweise für Lehrende {.unnumbered}
+
+| Aufgabe | Lernziel | Eigenständiger Denkschritt | Einordnung und Zeit (Schätzung) |
+|---------|----------|----------------------------|---------------------------------|
+| 1 | [Lernziel] | [Denkschritt] | [Einordnung; Bearbeitung + Besprechung in min] |
+| 2 | [Lernziel] | [Denkschritt] | [Einordnung; Bearbeitung + Besprechung in min] |
+| 3 | [Lernziel] | [Denkschritt] | [Einordnung; Bearbeitung in min] |
 :::

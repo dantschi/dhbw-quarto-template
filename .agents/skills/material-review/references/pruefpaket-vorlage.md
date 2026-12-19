@@ -82,8 +82,8 @@ aufgeführten Materialien. Benenne nicht belegbare Aussagen als offene Fragen.
 
 Lernweg und Lösbarkeit: Gib den erkennbaren Gedankengang zuerst kurz in eigenen
 Worten wieder. Prüfe anhand der dokumentierten Vorkenntnisse die Begriffseinführung
-und fehlende Zwischenschritte. Bei Vorlesungen Einstiegsfrage, Abschnittsorientierung
-und Skriptfluss prüfen; bei Aufgaben Anspruch und selbstständige Lösbarkeit.
+und fehlende Zwischenschritte. Bei Vorlesungen Einstiegsfrage, Abschnittsorientierung,
+Übungen am Ende der Themenblöcke und Skriptfluss prüfen; bei Aufgaben Anspruch und selbstständige Lösbarkeit.
 Foliennähe nur anhand tatsächlich zugehöriger Materialien beurteilen.
 Nutze eine getrennte Studierendenversion zunächst ohne Musterlösung, sofern sie
 vorliegt, und vergleiche anschließend die Lösung. Ist diese Trennung nicht möglich,

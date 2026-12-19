@@ -66,6 +66,9 @@ Freigabepflicht ein und ersetzt weder Tests noch die Beurteilung durch Lehrende.
    Prüfe bei Vorlesungen die [aktivierende Einstiegsfrage](../../../vorlesungen/AGENTS.md#aktivierende-einstiegsfrage-je-vorlesung) ausdrücklich:
    Platzierung vor Agenda/Lernzielen, Passung zum Vorwissen, begründbare Antworten ohne vorweggenommene Lösung,
    Denk-/Austauschphase, vollständige Auflösung samt Fehlvorstellungen in den Notizen und spätere Wiederaufnahme.
+   Prüfe den [Aufbau der Einheit](../../../vorlesungen/AGENTS.md#aufbau-einer-vorlesungseinheit): Themenblöcke mit abschließender Übung,
+   Übereinstimmung mit den Präsenzaufgaben des Übungsblatts, Abschluss mit Selbststudium und kein Hinweis auf das Wiederholungsquiz in Folien oder Notizen;
+   begründete Abweichungen im Kursplan berücksichtigen.
    Prüfe je Aufgabe Lernziel und eigenständigen Denkschritt nach den [Didaktikregeln](../../../AGENTS.md#verständnis-transfer-und-prüfungsvorbereitung).
    Belege Foliennähe sowie Unter- oder Überforderung konkret am Lösungsweg und an den zugehörigen Folien/Beispielen mit Fundstellen;
    benenne dafür die vorausgesetzten Kenntnisse, Schritte, Hilfen und geschätzte Zeit und schlage eine passende Aufgabenvariante vor.

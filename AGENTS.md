@@ -8,6 +8,8 @@ Für Programmieraufgaben mit Startcode gelten zusätzlich die [Regeln für Codep
 
 Lies für Inhalte zu Informatik, Digitaltechnik, Mikrocomputertechnik und Realzeitsystemen außerdem die jeweils einschlägigen Abschnitte in [FACHREGELN.md](FACHREGELN.md). Entscheidend ist der Inhalt einer Aufgabe oder eines Beispiels, nicht allein der Modulname; mehrere Fachabschnitte können gemeinsam gelten.
 
+Lies vor dem Erstellen oder Überarbeiten von Materialien den [Kursplan](KURSPLAN.md), insbesondere den Abschnitt „Kursspezifische Festlegungen“. Diese Festlegungen gehen den allgemeinen Gestaltungs- und Ablaufregeln dieser Datei, der Bereichsregeln und der Skills vor, soweit sie ausdrücklich abweichen; fachliche Korrektheit, Quellenbelege und die Trennung von Lösungen bleiben unberührt. Trage kursbezogene Abweichungen dort ein, nicht in die allgemeinen Regeldateien, damit spätere Template-Aktualisierungen übernommen werden können.
+
 ## Aufgabenbezogene Skills
 
 Für wiederkehrende Arbeitsaufträge stehen projektbezogene Skills unter `.agents/skills/` bereit. Verwende bei passender Aufgabe die jeweilige Anleitung; diese Datei und die fachlichen Regeln gelten weiterhin. Die Skills teilen die [gemeinsame Arbeitsweise](.agents/skills/references/arbeitsweise.md), einschließlich des Erhalts vorhandener Struktur und Inhalte bei Überarbeitungen.
@@ -38,7 +40,7 @@ Unterstütze den Entwurf von Vorlesungsmaterial für das in `README.md` beschrie
 
 ### Kurskontext und Lernziele
 
-- Dokumentiere den Kurskontext zentral in `README.md` im Abschnitt „Kursrahmen und Lernziele“: Modulname und -kürzel, Semester bzw. Studienrichtung, vorausgesetzte Kenntnisse, verfügbare Präsenz- und Selbstlernzeit einschließlich des vorgesehenen Selbststudiums je Übungsblatt und gegebenenfalls der Antwortzeit je Quizfrage, vorgesehene Prüfungsform sowie Literatur und Werkzeuge. Halte Titel und Modulbezüge in `_quarto.yml` dazu konsistent.
+- Dokumentiere den Kurskontext für Studierende knapp in `README.md` im Abschnitt „Kursrahmen und Lernziele“ und die ausführliche Planung in [KURSPLAN.md](KURSPLAN.md): Modulname und -kürzel, Semester bzw. Studienrichtung, vorausgesetzte Kenntnisse, verfügbare Präsenz- und Selbstlernzeit einschließlich des vorgesehenen Selbststudiums je Übungsblatt und gegebenenfalls der Antwortzeit je Quizfrage, vorgesehene Prüfungsform sowie Literatur und Werkzeuge. Halte Titel und Modulbezüge in `_quarto.yml` dazu konsistent.
 - Ergänze je nach Inhalt Programmiersprache und Standard bzw. Laufzeitversion, Zielplattform mit relevantem Controller/Kern und Architekturvariante, Toolchainversion und relevante Compileroptionen sowie das verwendete Zeitmodell. Benenne die Fachschwerpunkte, deren Regeln gelten. Setze eine bestimmte Wortbreite, Hardware oder Toolchain nicht stillschweigend voraus.
 - Übernimm Vorgaben aus dem tatsächlich vorliegenden Modulhandbuch und benenne dessen Fassung. Erfinde keine offiziellen Lernziele, Prüfungsanforderungen oder Zeitvorgaben. Kläre fehlende Angaben, die den Entwurf wesentlich bestimmen; kennzeichne sonst begründete Annahmen im Entwurf.
 - Formuliere pro Einheit wenige beobachtbare Lernziele, etwa „berechnen“, „dimensionieren“, „messen“, „erklären“ oder „beurteilen“. Ordne jedem Lernziel eine passende Übung oder Verständnisprüfung zu; Aufgaben und Prüfungsniveau müssen zu den Lernzielen passen.
@@ -130,6 +132,7 @@ Gilt für Quarto-, Markdown- und Stylesheet-Dateien (`**/*.{qmd,scss,css,md}`).
 - Begleitende Lernnotizen **immer** in `::: notes` … `:::` schreiben. Sie erklären die Folie als zusammenhängenden Lerntext und dürfen didaktische Hinweise enthalten; reine Regieanweisungen reichen nicht aus.
 - **Übungsblätter** unter `labs/lab_NN_….qmd`: Lösungen in `::: {.content-visible when-profile="solution"} … :::`; Studierende ohne Profil, Musterlösung mit `--profile solution` (siehe `labs/_quarto-solution.yml`, `build_labs.sh`)
 - Code-Blöcke immer mit passender Sprache taggen für Syntax-Highlighting
+- In PDFs werden lange Codezeilen mit einem Fortsetzungspfeil umbrochen. Halte Codezeilen auf Folien trotzdem möglichst unter etwa 60 Zeichen und in Übungsblättern unter etwa 85 Zeichen, damit sie auch im Handout ohne Umbruch lesbar bleiben.
 
 ### Ausgabeformate und Prüfung
 
@@ -137,11 +140,13 @@ Verwende nach Einrichtung und Aktivierung der gemeinsamen Build-Umgebung `python
 
 | Zweck | Aufruf aus dem Repository-Stamm | Erwartete Ausgabe |
 |-------|--------------------------------|-------------------|
-| Website und Vorträge mit Notizen nur in der Speaker View | `python3 scripts/build-materials.py website` | u. a. `_site/vorlesungen/01_kickoff.html` |
-| Reguläre PDF-Handouts mit Folieninhalt und Lernnotizen | `python3 scripts/build-materials.py handouts` | u. a. `_site/vorlesungen/01_kickoff-handout.pdf`; zusätzlich `_handout/vorlesungen/01_kickoff.pdf` |
-| Übungsblätter und Musterlösungen | `python3 scripts/build-materials.py labs` | u. a. `_site/labs/lab_01_beispiel.pdf` und `lab_01_beispiel-musterloesung.pdf`; zusätzlich `labs/_output/*-{studierende,musterloesung}.pdf` |
+| Website und Vorträge mit Notizen nur in der Speaker View | `python3 scripts/build-materials.py website` | `_site/vorlesungen/<NN_thema>.html` |
+| Reguläre PDF-Handouts mit Folieninhalt und Lernnotizen | `python3 scripts/build-materials.py handouts` | `_site/vorlesungen/<NN_thema>-handout.pdf`; zusätzlich `_handout/vorlesungen/<NN_thema>.pdf` |
+| Übungsblätter und Musterlösungen | `python3 scripts/build-materials.py labs` | `_site/labs/<lab_NN_thema>.pdf` und `<lab_NN_thema>-musterloesung.pdf`; zusätzlich `labs/_output/*-{studierende,musterloesung}.pdf` |
 | Programmierprojekte einschließlich Startzustand, Referenzlösung und entpacktem Paket | `python3 scripts/build-materials.py code` | `_site/labs/<lab_id>-startcode.zip` für vorhandene Manifeste |
-| Optionales HTML-Handout mit sichtbaren Notizen | `quarto render vorlesungen/01_kickoff.qmd --profile handout --to revealjs` | `_handout/vorlesungen/01_kickoff.html` |
+| Optionales HTML-Handout mit sichtbaren Notizen | `quarto render vorlesungen/<NN_thema>.qmd --profile handout --to revealjs` | `_handout/vorlesungen/<NN_thema>.html` |
+
+`<NN_thema>` und `<lab_NN_thema>` stehen für den Dateinamen einer Vorlesung bzw. eines Übungsblatts ohne Endung, im Template etwa `01_kickoff` und `lab_01_beispiel`; in Unterordnern bleibt der relative Pfad erhalten.
 
 Der gemeinsame Build verarbeitet Vorlesungen und nummerierte Übungsblätter bzw. `probeklausur.qmd` auch in Unterordnern, schließt Vorlagen aus und übernimmt nur frisch erfolgreich gerenderte Ergebnisse. Verwende alte PDFs im Quellordner nicht als Erfolgsnachweis. Fehlende oder leere Pflichtausgaben und Renderfehler dürfen nicht übersprungen werden; ein fehlgeschlagener Build darf keine Veröffentlichung auslösen. Die Veröffentlichung verwendet ausschließlich die geprüften Dateien aus `_site/`.
 

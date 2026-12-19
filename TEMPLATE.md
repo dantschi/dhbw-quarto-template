@@ -41,6 +41,7 @@ Der obere, zusammenhängende Template-Teil ist durch `<!-- TODO TEMPLATE-TEIL BE
 | `index.qmd` | **Beibehalten:** `{{< include README.md >}}` übernimmt die gesamte aktuelle README |
 | `vorlesungen/01_kickoff.qmd` | **Ersetzen:** Folieninhalt und Notizen |
 | `labs/lab_01_beispiel.qmd` | **Ersetzen** oder aus `lab_template.qmd` ableiten |
+| `labs/lab_02_suchen.qmd`, `code/labs/lab_02_suchen/` | Als Vorlage für ein Programmierprojekt anpassen oder [entfernen](#programmierbeispiel-entfernen) |
 | `AGENTS.md`, `vorlesungen/AGENTS.md`, `quizacademy/AGENTS.md` | optional **Anpassen:** Modulbezug und Zielgruppe |
 
 ## Kurskontext festlegen
@@ -99,7 +100,7 @@ Der Quiz-Skill enthält einen Formatvalidator für eine oder mehrere CSV-Dateien
 python3 .agents/skills/quiz-erstellen/scripts/validate_quiz.py quizacademy/datei.csv
 ```
 
-Dieser prüft das Dateiformat und die formalen Antwortbedingungen. Ob Fragen, Optionen und Erläuterungen fachlich richtig und didaktisch geeignet sind, wird gesondert geprüft. Die Skripttests laufen mit `python3 -m unittest discover -s tests -v`.
+Dieser prüft das Dateiformat, die formalen Antwortbedingungen und die Zeichengrenzen für die Antwortzeit aus [quizacademy/AGENTS.md](quizacademy/AGENTS.md#länge-und-bearbeitungszeit); `--ohne-laengen` schaltet die Längenprüfung für Quizze ohne Zeitlimit ab. Ob Fragen, Optionen und Erläuterungen fachlich richtig und didaktisch geeignet sind, wird gesondert geprüft. Die Skripttests laufen mit `python3 -m unittest discover -s tests -v`.
 
 Für größere Materialreviews gibt es eine [ausfüllbare Prüfpaket-Vorlage](.agents/skills/material-review/references/pruefpaket-vorlage.md) und ein [konkretes Beispiel für „Suchen und Zählen“](.agents/skills/material-review/examples/pruefpaket-lab-02-suchen.md). Das Paket grenzt Quellen, Lernziele, Voraussetzungen, Materialstand und Prüfaufträge ab. Wenn das KI-Tool neue Agenten ohne bisherigen Chatverlauf unterstützt, können Fachprüfung und Lernwegprüfung getrennt erfolgen; andernfalls benennt der Review diese Grenze. Paketvorbereitung ist noch keine ausgeführte Prüfung. Der [Review-Skill](.agents/skills/material-review/SKILL.md#optionales-review-mit-abgegrenztem-prüfpaket) beschreibt Ablauf und Zusammenführung.
 
@@ -110,8 +111,8 @@ Ein Übungsblatt kann optional ein Programmierprojekt enthalten. Aufgabenblatt u
 Unterstützt werden derzeit Projektordner direkt unter `code/labs/` mit der Kennung `lab_NN_thema` und dem zugehörigen Blatt direkt unter `labs/`. `NN` ist zweistellig; für das Thema sind ASCII-Buchstaben, Ziffern, Unterstriche und Bindestriche erlaubt. Kennungen mit `template` bleiben Vorlagen und sind nicht als Programmierprojekt zulässig.
 
 ```text
-labs/lab_02_suchen.qmd
-code/labs/lab_02_suchen/
+labs/lab_NN_thema.qmd
+code/labs/lab_NN_thema/
   README.md
   lab.json
   starter/
@@ -119,7 +120,7 @@ code/labs/lab_02_suchen/
   tests/
 ```
 
-Das [Python-Beispiel zur linearen Suche](code/labs/lab_02_suchen/README.md) verwendet Python 3.12.x und ausschließlich die Standardbibliothek. Es demonstriert importierbaren Startcode mit nummerierten TODOs, eine Referenzlösung mit gleichen Schnittstellen und öffentliche Prüfungen. Die Aufgaben-PDF enthält denselben Downloadlink wie die Kursübersicht.
+Das mitgelieferte [Python-Beispiel zur linearen Suche](code/labs/lab_02_suchen/README.md) mit der Kennung `lab_02_suchen` verwendet Python 3.12.x und ausschließlich die Standardbibliothek. Es demonstriert importierbaren Startcode mit nummerierten TODOs, eine Referenzlösung mit gleichen Schnittstellen und öffentliche Prüfungen. Die Aufgaben-PDF enthält denselben Downloadlink wie die Kursübersicht. Ein Kurs ohne Programmierprojekt entfernt das Beispiel wie unter [Programmierbeispiel entfernen](#programmierbeispiel-entfernen) beschrieben.
 
 ### Anleitung und Ausgangszustand
 
@@ -129,7 +130,7 @@ Die Referenzlösung erfüllt die Aufgabenstellung und besteht alle deklarierten 
 
 ### Manifest und Prüfvertrag
 
-Jedes unterstützte Projekt besitzt eine [`lab.json`](code/labs/lab_02_suchen/lab.json) mit Schema-Version `1`:
+Jedes unterstützte Projekt besitzt eine `lab.json` mit Schema-Version `1` (Beispiel: [`code/labs/lab_02_suchen/lab.json`](code/labs/lab_02_suchen/lab.json)):
 
 | Feld | Bedeutung |
 |------|-----------|
@@ -158,9 +159,20 @@ python3 scripts/build-materials.py code
 
 `labs` und `all` prüfen vorhandene Programmierprojekte zusätzlich zu den PDF-Ausgaben; `code` prüft und paketiert nur die Projekte. Nur ausdrücklich in `student_files` genannte Dateien kommen in das Archiv; keine ungefilterten Verzeichnisse, Referenzlösungen, internen Tests, Caches oder Buildreste übernehmen. Das ZIP erhält den obersten Ordner `<lab_id>/`, wird frisch entpackt und erneut mit dem Startervertrag geprüft. Versionierte Quellen werden durch diese Prüfläufe nicht verändert. Fehlende Dateien, unpassende Laufzeiten und unerwartete Ergebnisse lassen den Build fehlschlagen.
 
-Das öffentliche Paket des Beispiels liegt unter `_site/labs/lab_02_suchen-startcode.zip`. Auf der Website wird es relativ als `labs/lab_02_suchen-startcode.zip` verlinkt; aus dem direkt unter `labs/` liegenden Aufgabenblatt als `lab_02_suchen-startcode.zip`. Referenzcode erhält kein automatisches Downloadpaket.
+Das öffentliche Paket eines Projekts liegt unter `_site/labs/<lab_id>-startcode.zip`, im Beispiel `_site/labs/lab_02_suchen-startcode.zip`. Auf der Website wird es relativ als `labs/<lab_id>-startcode.zip` verlinkt; aus dem direkt unter `labs/` liegenden Aufgabenblatt als `<lab_id>-startcode.zip`. Referenzcode erhält kein automatisches Downloadpaket.
 
 Ein öffentliches Git-Repository macht auch `solution/` lesbar. Getrennte ZIPs und das Quarto-Profil `solution` steuern die ausgelieferten Artefakte, verbergen aber keine Repository-Dateien. Sollen Lösungen erst später oder nur für Lehrende zugänglich sein, brauchen sie eine dafür geeignete getrennte Ablage. Die Beispielreferenz in diesem Template ist bewusst öffentlich.
+
+### Programmierbeispiel entfernen
+
+Enthält ein Kurs kein Programmierprojekt, entfernen Sie das Beispiel vollständig, damit keine Verweise ins Leere zeigen:
+
+1. `labs/lab_02_suchen.qmd` und den Ordner `code/labs/lab_02_suchen/` löschen.
+2. In der Kursübersicht der `README.md` die Beispielzeile mit den Links auf `lab_02_suchen` ersetzen; ohne Programmierprojekte kann die Spalte „Startcode“ samt Hinweis entfallen, ebenso der Abschnitt „Programmieraufgaben mit Startcode“ der Homepage. Die übrigen Erwähnungen stehen im oberen Template-Teil und entfallen mit ihm.
+3. Das Beispielprüfpaket `.agents/skills/material-review/examples/pruefpaket-lab-02-suchen.md` löschen und die Verweise darauf in `.agents/skills/material-review/SKILL.md` und `.agents/skills/material-review/references/pruefpaket-vorlage.md` entfernen.
+4. Den Hinweis „Beispiel: lab_02_suchen.qmd“ im Kommentar von `labs/lab_template.qmd` entfernen und in diesem Dokument die als Beispiel gekennzeichneten Verweise auf `lab_02_suchen` streichen.
+5. Python 3.12 in GitHub Actions und `tests/test_programming_labs.py` beibehalten: Build-Skripte und Tests benötigen Python, und die Tests arbeiten mit eigenen Testdaten.
+6. Mit `python3 scripts/build-materials.py all` prüfen, dass der vollständige Build ohne Programmierprojekt gelingt. `grep -rnE --exclude-dir=.git 'lab_02_suchen|lab-02-suchen' .` zeigt verbliebene Verweise; Treffer in `tests/` (eigene Testdaten) und in dieser Checkliste sind beabsichtigt.
 
 ## Build-Umgebung einrichten
 
@@ -179,10 +191,15 @@ Das Setup prüft die Downloads mit SHA-256 und installiert folgende festgelegte 
 | Quarto | 1.11.9 |
 | Node.js | 24.22.1 |
 | Chrome Headless Shell für Mermaid-PDFs | 157.0.8103.38 |
-| TinyTeX mit vollständigem Paketbestand | 2026.11 |
+| TinyTeX (Standardbündel mit rund 320 Paketen, nicht das vollständige TeX Live) | 2026.11 |
+| Zusätzliche TeX-Live-Pakete für `lang: de`: `ctablestack`, `luatexbase`, `selnolig`, `hyphen-german`, `babel-german` | tlnet-Momentaufnahme vom 28.10.2026 |
 | `rsvg-convert` für SVGs in PDFs | 2.60.0 |
 
 `source scripts/activate.sh` in jeder neuen Shell ausführen. Die Aktivierung wählt die installierten Werkzeuge einschließlich Browser und TeX und berücksichtigt die Proxy-Konfiguration der Cloud-Umgebung. Das Setup kann erneut ausgeführt werden. Für eine gemeinsame Installation außerhalb des Checkouts kann vor Setup und Aktivierung `DHBW_TOOLCHAIN_DIR` auf ein beschreibbares Verzeichnis gesetzt werden. Im Build werden fehlende TeX-Pakete nicht automatisch nachinstalliert; nötige Änderungen am Paketbestand gehören zur gemeinsamen Toolchain.
+
+Die Projekte setzen `lang: de` (in `_quarto.yml` und, weil die Übungsblätter ein eigenes Quarto-Projekt bilden, zusätzlich in `labs/_quarto.yml`). Quarto erzeugt damit deutsche Beschriftungen wie „Abbildung“ und „Tabelle“, `lang="de"` im HTML und PDFs mit Babel und deutscher Silbentrennung. Die dafür nötigen Pakete fehlen im TinyTeX-Bündel. Das Setup lädt sie aus der datierten tlnet-Momentaufnahme auf `www.texlive.info`, deren Paketstände dem Bündel entsprechen, und prüft sie mit den in `TEXLIVE_EXTRA_PACKAGES` festgehaltenen SHA-256-Summen. `librsvg2-bin` stammt aus dem dauerhaften Archiv `snapshot.debian.org`, weil das reguläre Debian-Paketverzeichnis ersetzte Versionen entfernt; `RSVG_SNAPSHOT` hält den Archivzeitpunkt fest.
+
+Downloads werden bei kurzen Serverausfällen mehrfach mit Pause wiederholt; GitHub Actions speichert die geprüften Archive unter `.tools/downloads` zwischen. Eine Cloud-Umgebung mit eingeschränktem Netzwerk muss die Download-Quellen aus `scripts/setup.sh` zulassen: GitHub-Releases (Quarto, TinyTeX), `nodejs.org`, `storage.googleapis.com` (Chrome for Testing), `snapshot.debian.org` und `www.texlive.info`.
 
 Die festgelegten Renderwerkzeuge verringern Unterschiede zwischen Cloud und CI. Betriebssystem und Systembibliotheken bleiben Teil der Umgebung; bytegleiche Ausgaben über verschiedene Betriebssysteme hinweg sind damit nicht garantiert. PlantUML benötigt bei einem Cache-Miss weiterhin Zugriff auf den konfigurierten Kroki-Dienst.
 
@@ -230,6 +247,6 @@ Der Build-Job prüft die Build-Skripte, richtet die gemeinsame Toolchain ein und
 
 Ein eigener Deploy-Job veröffentlicht nur auf `main` und nur nach erfolgreichem Build die bereits geprüften Dateien auf **`gh-pages`**. Er rendert nicht erneut und installiert über `scripts/setup.sh --quarto-only` nur das dafür benötigte Quarto. Nur dieser Job erhält Schreibrechte auf Repository-Inhalte.
 
-**Einmalig:** Branch `gh-pages` anlegen und unter *Settings → Pages* als Veröffentlichungsquelle auswählen (*Deploy from a branch*). Die Repository-Richtlinien müssen dem Deploy-Job die angeforderten Schreibrechte erlauben. Für öffentliche Kursseiten das Repository **public** stellen.
+**Einmalig:** Fehlt der Branch `gh-pages`, legt ihn der Deploy-Job beim ersten Lauf auf `main` als leeren, von `main` unabhängigen Branch an und veröffentlicht anschließend die Website darauf. Danach unter *Settings → Pages* die Quelle *Deploy from a branch* mit Branch `gh-pages` und Ordner `/ (root)` auswählen. Die Repository-Richtlinien müssen dem Deploy-Job die angeforderten Schreibrechte erlauben (*Settings → Actions → General → Workflow permissions*). Für öffentliche Kursseiten das Repository **public** stellen.
 
 **Hinweis:** Hochschullogos und Marken sind nicht Teil der CC-BY-Lizenz — siehe [`LICENSE`](LICENSE) und den Abschnitt *OER und Lizenz* in der `README.md`.

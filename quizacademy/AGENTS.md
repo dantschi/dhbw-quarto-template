@@ -34,8 +34,28 @@ Prüfe fachabhängige Annahmen nach den [einschlägigen Fachregeln](../FACHREGEL
 
 Richtige Antworten dürfen nicht systematisch durch Länge, Detailgrad, Grammatik oder wiederkehrende Zusätze erkennbar sein. Formuliere alle Optionen als vergleichbar präzise, in sich abgeschlossene Aussagen. Nutze keine feste Längenquote und verlängere falsche Optionen nicht künstlich. Verteile die Positionen der richtigen Antworten ohne auffälliges Muster.
 
+## Länge und Bearbeitungszeit
+
+Im Präsenzeinsatz steht je Frage nur eine begrenzte Antwortzeit zur Verfügung. Halte den im Kurs verwendeten Wert im Kursrahmen der `README.md` fest. Das Lesen von Frage und Optionen soll davon nur etwa ein Drittel beanspruchen, damit die Zeit auf die fachliche Denkleistung entfällt. Für 30 s je Frage gelten folgende Obergrenzen, gezählt in Zeichen einschließlich Leer- und Satzzeichen:
+
+| Bestandteil | Obergrenze |
+|-------------|------------|
+| Fragetext | 120 Zeichen |
+| jede einzelne Antwortoption | 45 Zeichen |
+| Fragetext und alle vier Optionen zusammen | 200 Zeichen |
+
+200 Zeichen entsprechen etwa 30 Wörtern und bei geschätzten 150 bis 200 Wörtern je Minute für Fachtext rund 10 s Lesezeit. Diese Lesegeschwindigkeit ist eine Annahme; zeigen QuizAcademy-Auswertungen viele Zeitüberschreitungen bei einer Frage, wird sie weiter gekürzt. Verwendet der Kurs eine andere Antwortzeit, passe Tabelle und Grenzwerte im Validator (`MAX_QUESTION`, `MAX_OPTION`, `MAX_TOTAL`) gemeinsam an. Für ein Quiz ohne Zeitlimit lässt sich die Längenprüfung mit `--ohne-laengen` abschalten.
+
+- Ein fester, in allen Quizzen des Kurses gleichlautender Notationshinweis am Anfang des Fragetextes, etwa „¬ steht für den Überstrich.“, zählt nicht mit, sofern er im Validator unter `FIXED_NOTATION_HINTS` eingetragen ist. Setze ihn nur, wenn die Notation in Frage, Optionen oder Erläuterung vorkommt.
+- Die Erläuterung ist nicht begrenzt, weil sie erst nach der Antwort erscheint. Sie begründet weiterhin in einem oder zwei Sätzen.
+- Der Lösungsweg umfasst höchstens zwei Denk- oder Rechenschritte, die ohne Notizen im Kopf gelingen. Mehrstellige Rechnungen mit Zwischenergebnissen, längeres Abzählen und das Nachbauen größerer Tabellen oder Schaltungen aus einer Textbeschreibung gehören in Übungsaufgaben.
+- Gib Kontext nur an, soweit er die Lösung bestimmt. Formuliere Begründungen in Optionen kurz und untereinander vergleichbar lang.
+- Die Grenzen sind Obergrenzen, keine Zielwerte. Kürzen darf weder nötige Annahmen entfernen noch den Anspruch senken; wird eine Frage nur durch Weglassen notwendiger Angaben kurz genug, teile den Inhalt auf eine andere Fragestellung auf.
+
+Der [Formatvalidator](../.agents/skills/quiz-erstellen/scripts/validate_quiz.py) prüft die drei Zeichengrenzen. Die Zahl der Denkschritte ist fachlich zu prüfen.
+
 ## Qualitätsprüfung
 
-Prüfe vor dem Abschluss die unveränderte Kopfzeile, elf Spalten je Zeile, `Multiple Choice`, vier nichtleere und unterschiedliche Antwortoptionen sowie genau ein `correct` und drei `incorrect`. Prüfe außerdem fachliche Eindeutigkeit, Bezug zu Vorlesung und Lernziel, Rechenergebnisse und unbeabsichtigte Lösungshinweise. Prüfe ausdrücklich die erforderliche Denkleistung und den Abstand zum vorgerechneten bzw. erklärten Folienbeispiel sowie Anspruch und Abdeckung des gesamten Fragensatzes.
+Prüfe vor dem Abschluss die unveränderte Kopfzeile, elf Spalten je Zeile, `Multiple Choice`, vier nichtleere und unterschiedliche Antwortoptionen, genau ein `correct` und drei `incorrect` sowie die Zeichengrenzen aus [Länge und Bearbeitungszeit](#länge-und-bearbeitungszeit). Prüfe außerdem fachliche Eindeutigkeit, Bezug zu Vorlesung und Lernziel, Rechenergebnisse und unbeabsichtigte Lösungshinweise. Prüfe ausdrücklich die erforderliche Denkleistung und den Abstand zum vorgerechneten bzw. erklärten Folienbeispiel sowie Anspruch und Abdeckung des gesamten Fragensatzes.
 
 Halte für Lehrende je Frage knapp Lernziel, Denkschritt und begründeten Anspruch fest; bei Anwendungs- und Transferfragen auch, was gegenüber der Vorlage selbstständig übertragen werden muss. Eine kompakte Prüfnotiz im Arbeitsbericht genügt; keine zusätzlichen CSV-Spalten oder gesonderten Dateien erzwingen. Berichte nur Prüfungen, die tatsächlich durchgeführt wurden.

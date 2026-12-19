@@ -112,7 +112,7 @@ Herzlich willkommen zur Vorlesung **[Modulname] ([Modulkürzel])** an der Dualen
 | Studiengang und Studienrichtung | [Studiengang / Studienrichtung] |
 | Semester | [Semester] |
 | Vorausgesetzte Kenntnisse | [Vorkenntnisse] |
-| Präsenz- und Selbstlernzeit | [Umfang und Zeitbudget] |
+| Präsenz- und Selbstlernzeit | [Umfang und Zeitbudget; vorgesehenes Selbststudium je Übungsblatt; Antwortzeit je Quizfrage, falls Quizze eingesetzt werden] |
 | Prüfungsform und Hilfsmittel | [Vorgesehene Prüfungsform und erlaubte Hilfsmittel] |
 | Technische Voraussetzungen | [Bei Bedarf: Sprache und Version, Zielplattform, Werkzeuge, Zeitmodell] |
 | Modulvorgaben | [Modulhandbuch mit Fassung und Fundstelle; offene Vorgaben kennzeichnen] |

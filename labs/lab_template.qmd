@@ -20,10 +20,6 @@ subtitle: "[Modulname] ([Modulkürzel])"
 
 [Aufgabenstellung]
 
-### Ihre Lösung {.unnumbered}
-
-*(Notieren Sie Ihre Lösung hier.)*
-
 ::: {.content-visible when-profile="solution"}
 **Musterlösung Aufgabe 1**
 
@@ -33,10 +29,6 @@ subtitle: "[Modulname] ([Modulkürzel])"
 ## Aufgabe 2: [Aufgabentitel]
 
 [Aufgabenstellung]
-
-### Ihre Lösung {.unnumbered}
-
-*(Notieren Sie Ihre Lösung hier.)*
 
 ::: {.content-visible when-profile="solution"}
 **Musterlösung Aufgabe 2**

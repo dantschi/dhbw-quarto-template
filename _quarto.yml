@@ -6,6 +6,11 @@ project:
     - "vorlesungen/"
     - "!labs/"
 
+# Dokumentsprache: deutsche Beschriftungen („Abbildung“, „Tabelle“) und Oberflächentexte,
+# lang="de" im HTML sowie Babel mit deutscher Silbentrennung in den PDFs. Die dafür
+# nötigen TeX-Pakete installiert scripts/setup.sh (TEXLIVE_EXTRA_PACKAGES).
+lang: de
+
 # WaveDrom + PlantUML (Kroki) via quarto-livefigures; Mermaid bleibt Quarto-nativ.
 # Syntax: ```{.wavedrom} / ```{.plantuml} — Klassenform mit Punkt (siehe AGENTS.md, Diagramm-Entscheidungsbaum).
 filters:

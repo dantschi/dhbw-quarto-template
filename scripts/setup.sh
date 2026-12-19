@@ -36,7 +36,9 @@ mkdir -p "$toolchain_dir/downloads"
 download() {
   local url="$1" file="$2" digest="$3"
   if [[ ! -f "$file" ]]; then
-    curl --fail --location --silent --show-error --retry 3 --connect-timeout 15 --max-time 600 "$url" -o "$file.partial"
+    # Retries with a pause bridge short server outages (for example TLS handshake timeouts).
+    curl --fail --location --silent --show-error --retry 6 --retry-delay 10 --retry-connrefused \
+      --connect-timeout 15 --max-time 600 "$url" -o "$file.partial"
     mv "$file.partial" "$file"
   fi
   printf '%s  %s\n' "$digest" "$file" | sha256sum --check --status || {
@@ -93,19 +95,28 @@ rsvg_dir="$toolchain_dir/rsvg-$RSVG_VERSION"
 if [[ ! -f "$rsvg_dir/.installed-sha256" ]] || [[ "$(cat "$rsvg_dir/.installed-sha256")" != "$RSVG_SHA256" ]]; then
   [[ ! -e "$rsvg_dir" ]] || { echo "Unrecognized installation: $rsvg_dir" >&2; exit 1; }
   archive="$toolchain_dir/downloads/librsvg2-bin-$RSVG_VERSION.deb"
-  download "https://deb.debian.org/debian/pool/main/libr/librsvg/librsvg2-bin_${RSVG_VERSION}_amd64.deb" "$archive" "$RSVG_SHA256"
+  download "https://snapshot.debian.org/archive/debian/$RSVG_SNAPSHOT/pool/main/libr/librsvg/librsvg2-bin_${RSVG_VERSION}_amd64.deb" "$archive" "$RSVG_SHA256"
   stage="$(mktemp -d "$toolchain_dir/.rsvg.XXXXXX")"
   dpkg-deb -x "$archive" "$stage"
   printf '%s\n' "$RSVG_SHA256" > "$stage/.installed-sha256"
   mv "$stage" "$rsvg_dir"
 fi
 source "$repo_dir/scripts/activate.sh"
+tlpdb="$toolchain_dir/texlive-$TEXLIVE_VERSION/tlpkg/texlive.tlpdb"
+for entry in $TEXLIVE_EXTRA_PACKAGES; do
+  package="${entry%%:*}"
+  grep -qx "name $package" "$tlpdb" && continue
+  archive="$toolchain_dir/downloads/tlnet-${TEXLIVE_EXTRA_SNAPSHOT//\//-}-$package.tar.xz"
+  download "https://www.texlive.info/tlnet-archive/$TEXLIVE_EXTRA_SNAPSHOT/tlnet/archive/$package.tar.xz" "$archive" "${entry#*:}"
+  tlmgr install --no-depends --file "$archive"
+done
 quarto --version
 node --version
 "$QUARTO_CHROMIUM" --version
 lualatex --version | head -1
 rsvg-convert --version
-for package in tcolorbox.sty sectsty.sty needspace.sty adjustbox.sty texgyreheros-regular.otf; do
+for package in tcolorbox.sty sectsty.sty needspace.sty adjustbox.sty texgyreheros-regular.otf \
+  luatexbase.sty selnolig.sty hyph-de-1996.pat.txt ngerman.ldf; do
   kpsewhich "$package" >/dev/null || { echo "Missing package in pinned TeX bundle: $package" >&2; exit 1; }
 done
 echo 'Toolchain ready. Run: source scripts/activate.sh'

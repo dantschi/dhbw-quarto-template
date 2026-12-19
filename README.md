@@ -130,12 +130,26 @@ Der rote Faden der Veranstaltung:
 
 **[Ebene 1] → [Ebene 2] → [Ebene 3] → [Ebene 4]**
 
-Pro Einheit: Folien (Reveal.js), Handout-PDF sowie Übungsblatt (Studierende / Musterlösung). Für Programmieraufgaben gibt es optional ein Startcode-ZIP. Links verweisen auf die Kurswebsite (relativ, funktioniert lokal und auf Pages).
+[Präsenzzeit und ihre Aufteilung, etwa Vorlesung mit Übungen und Labor; Lage der Termine.] Links verweisen auf die Kurswebsite (relativ, funktioniert lokal und auf Pages). „—“ bedeutet: Das Material ist geplant und wird ergänzt, sobald es erstellt und geprüft ist.
 
-| Einheit | Thema | Schwerpunkt | Folien | Handout | Übungsblatt | Musterlösung | Startcode |
-|--------:|-------|-------------|:------:|:-------:|:-----------:|:------------:|:---------:|
-| 1 | [Thema Einheit 1] | [Schwerpunkt] | [HTML](vorlesungen/01_kickoff.html) | [PDF](vorlesungen/01_kickoff-handout.pdf) | [PDF](labs/lab_01_beispiel.pdf) | [PDF](labs/lab_01_beispiel-musterloesung.pdf) | — |
-| 2 | [Thema Einheit 2] | [Schwerpunkt] | [HTML](vorlesungen/02_….html) | [PDF](vorlesungen/02_…-handout.pdf) | [PDF](labs/lab_02_suchen.pdf) | [PDF](labs/lab_02_suchen-musterloesung.pdf) | [ZIP](labs/lab_02_suchen-startcode.zip) |
+### Vorlesung mit Übungen ([Umfang])
+
+Pro Einheit: Folien (Reveal.js) und Handout-PDF in der Spalte „Vorlesung“, Übungsblatt und Musterlösung in der Spalte „Übung“.
+
+| Einheit | Thema | Schwerpunkte | Vorlesung | Übung |
+|--------:|-------|--------------|:---------:|:-----:|
+| 1 | [Thema Einheit 1] | [Schwerpunkte] | [Folien](vorlesungen/01_kickoff.html) · [Handout](vorlesungen/01_kickoff-handout.pdf) | [Blatt](labs/lab_01_beispiel.pdf) · [Lösung](labs/lab_01_beispiel-musterloesung.pdf) |
+| 2 | [Thema Einheit 2] | [Schwerpunkte] | — | — |
+
+### Labor ([Umfang])
+
+[Kurzbeschreibung des Labors: Werkzeuge, gegebenenfalls durchgängiges Projekt, Ablauf und Leistungsnachweis.] Zu jedem Labor gibt es eine Anleitung mit Musterlösung und bei Programmieraufgaben ein Startcode-ZIP.
+
+| Labor | Einheit | Aufgabe | Thema | Anleitung | Startcode |
+|------:|:-------:|---------|-------|:---------:|:---------:|
+| 1 | 2 | [Aufgabe im Labor] | [Thema] | [Anleitung](labs/lab_02_suchen.pdf) · [Lösung](labs/lab_02_suchen-musterloesung.pdf) | [ZIP](labs/lab_02_suchen-startcode.zip) |
+
+*(Labortabelle und den Abschnitt „Programmieraufgaben mit Startcode“ entfernen, wenn kein Labor vorgesehen ist; die Spalte „Startcode“ entfällt, wenn das Labor keine Programmieraufgaben enthält.)*
 
 **Hinweise:** Folien im Browser öffnen (Speaker View: Taste **S**). Handout-PDF = Folieninhalt mit Skriptnotizen. Quelltexte unter [`vorlesungen/`](vorlesungen/) und [`labs/`](labs/).
 

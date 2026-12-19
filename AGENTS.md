@@ -38,7 +38,7 @@ Unterstütze den Entwurf von Vorlesungsmaterial für das in `README.md` beschrie
 
 ### Kurskontext und Lernziele
 
-- Dokumentiere den Kurskontext zentral in `README.md` im Abschnitt „Kursrahmen und Lernziele“: Modulname und -kürzel, Semester bzw. Studienrichtung, vorausgesetzte Kenntnisse, verfügbare Präsenz- und Selbstlernzeit, vorgesehene Prüfungsform sowie Literatur und Werkzeuge. Halte Titel und Modulbezüge in `_quarto.yml` dazu konsistent.
+- Dokumentiere den Kurskontext zentral in `README.md` im Abschnitt „Kursrahmen und Lernziele“: Modulname und -kürzel, Semester bzw. Studienrichtung, vorausgesetzte Kenntnisse, verfügbare Präsenz- und Selbstlernzeit einschließlich des vorgesehenen Selbststudiums je Übungsblatt und gegebenenfalls der Antwortzeit je Quizfrage, vorgesehene Prüfungsform sowie Literatur und Werkzeuge. Halte Titel und Modulbezüge in `_quarto.yml` dazu konsistent.
 - Ergänze je nach Inhalt Programmiersprache und Standard bzw. Laufzeitversion, Zielplattform mit relevantem Controller/Kern und Architekturvariante, Toolchainversion und relevante Compileroptionen sowie das verwendete Zeitmodell. Benenne die Fachschwerpunkte, deren Regeln gelten. Setze eine bestimmte Wortbreite, Hardware oder Toolchain nicht stillschweigend voraus.
 - Übernimm Vorgaben aus dem tatsächlich vorliegenden Modulhandbuch und benenne dessen Fassung. Erfinde keine offiziellen Lernziele, Prüfungsanforderungen oder Zeitvorgaben. Kläre fehlende Angaben, die den Entwurf wesentlich bestimmen; kennzeichne sonst begründete Annahmen im Entwurf.
 - Formuliere pro Einheit wenige beobachtbare Lernziele, etwa „berechnen“, „dimensionieren“, „messen“, „erklären“ oder „beurteilen“. Ordne jedem Lernziel eine passende Übung oder Verständnisprüfung zu; Aufgaben und Prüfungsniveau müssen zu den Lernzielen passen.
@@ -84,6 +84,8 @@ Wo möglich konkrete Bezüge zu den Kurs-Tools herstellen (siehe `README.md`: `[
 ### Formeln & Notation
 
 Zwingend LaTeX (`$...$` oder `$$...$$`) für Formeln, Gleichungen und formale Notation.
+
+Setze auch einzelne logische und mathematische Zeichen im Fließtext, in Tabellen und in Bildunterschriften der Quarto-Quellen als LaTeX, etwa $\wedge$, $\vee$, $\oplus$, $\Rightarrow$, $\Leftrightarrow$, $\leftrightarrow$ oder $\mapsto$. Den PDF-Schriften – TeX Gyre Heros in Handouts, Latin Modern als Standardschrift der Übungsblätter – fehlen diese Zeichen; als Unicode geschrieben fehlen sie im PDF, ohne dass der Build abbricht. Welche Zeichen betroffen sind, hängt von der Schriftauswahl in `_quarto.yml`, `_quarto-handout.yml` und `labs/_quarto.yml` ab; prüfe Sonderzeichen deshalb im erzeugten PDF.
 
 ### Ingenieurwissenschaftliche Rechenprüfung
 
@@ -259,9 +261,19 @@ Zweispaltigkeit ist die **Ausnahme**, nicht der Standard:
 - Links: max. 3–5 kurze Bullets
 - Rechts: kurzer **Code**, kompakte **Tabelle** oder ausreichend großes **Diagramm**
 - Mermaid ist auch in Spalten zulässig; prüfe die korrekte Fence-/Div-Verschachtelung und das gerenderte Ergebnis. Nutze bei Platzmangel die volle Breite oder eine eigene Folie.
+- Steht eine kurze Liste neben einem hohen Diagramm, richtet `:::: {.columns .align-top}` beide Spalten oben aus; standardmäßig wird die kürzere Spalte vertikal zentriert.
 - Schrift nur leicht kleiner, wenn nötig — Hörsaal-Lesbarkeit beachten
 
 `{.scrollable}` ist eine optionale Hilfe für bewusst interaktive HTML-Folien. Behebe Überladung bevorzugt durch Aufteilen; Scrollen ersetzt keine vollständige, lesbare Darstellung im Vortrag und PDF-Handout.
+
+Bilder auf Folien sind standardmäßig auf `min(52vh, 480px)` Höhe begrenzt. Für abweichende Fälle stehen Klassen in `assets/styles/slides.scss` bereit; sie wirken im Vortrag, nicht im PDF-Handout:
+
+| Klasse am Bild | Höhe bis | Verwendung |
+|----------------|----------|------------|
+| `{.fig-tall}` | `min(74vh, 540px)` | Folie besteht nur aus Titel, Abbildung und kurzer Bildunterschrift |
+| `{.fig-small}` | `min(34vh, 250px)` | ergänzende Abbildung unter einigen Zeilen Text |
+
+WaveDrom- und PlantUML-Grafiken erhalten von der Extension die Klasse `livefigure` und werden automatisch auf die Folienbreite skaliert; Mermaid-Diagramme passt `assets/scripts/mermaid-fit.html` an den verbleibenden Platz an. Prüfe in beiden Fällen das gerenderte Ergebnis auf abgeschnittene Inhalte und lesbare Beschriftungen.
 
 ### Diagramm-Werkzeuge
 

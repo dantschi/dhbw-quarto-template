@@ -25,7 +25,7 @@ Zuerst bereits dokumentierte Vorgaben und die vorhandene Kursstruktur auswerten.
 Für eine belastbare Planung werden insbesondere benötigt:
 
 - Modulname/-kürzel, Semester/Studienrichtung und vorausgesetzte Kenntnisse
-- Verfügbare Präsenz- und Selbstlernzeit, Terminstruktur und Prüfungsform
+- Verfügbare Präsenz- und Selbstlernzeit, Selbststudium je Übungsblatt, Terminstruktur und Prüfungsform; bei Quizzen die Antwortzeit je Frage
 - Fachschwerpunkte, verbindliche Lernziele, Literatur und Werkzeuge
 - Inhaltlich nötige Sprache/Standard, Plattform/Architektur, Toolchain und Zeitmodell
 
